@@ -1,46 +1,168 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-11-28T12:34:38.859095+00:00
-// Date: 2026-11-28
+// Generated on: 2026-11-29T12:47:58.434504+00:00
+// Date: 2026-11-29
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0904",
-        "name": "to_heart_2",
-        "proper_name": "To Heart 2",
-        "category": "copyright",
-        "encrypted_count": "eFxvYw==",
-        "copyright": "To Heart",
-        "material": "Visual Novel",
-        "image_reference": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/To_Heart_2_Logo.svg/240px-To_Heart_2_Logo.svg.png?20210104203002"
+        "id": "t0041",
+        "name": "i-19_(kancolle)",
+        "proper_name": "I-19",
+        "category": "character",
+        "encrypted_count": "fVdvag==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/kancolle/images/e/e9/I-19_Full.png/revision/latest/scale-to-width-down/300?cb=20180817192054"
       },
       "tag2": {
-        "id": "t0480",
-        "name": "soga_no_tojiko",
-        "proper_name": "Soga no Tojiko",
+        "id": "t0643",
+        "name": "kosaka_honoka",
+        "proper_name": "Kosaka Honoka",
         "category": "character",
-        "encrypted_count": "e1dlYg==",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/touhou/images/0/07/Th13Tojiko.png/revision/latest?cb=20110813200351"
+        "encrypted_count": "eVVnbA==",
+        "copyright": "Love Live!",
+        "material": "Anime",
+        "image_reference": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtaWWcxlRz4wHbM_ZoGliMXb7LE18vs8kMZA&s"
       }
     },
     {
       "tag1": {
-        "id": "t0073",
-        "name": "jonathan_joestar",
-        "proper_name": "Jonathan Joestar",
+        "id": "t0941",
+        "name": "minamoto_no_raikou_(fate)",
+        "proper_name": "Minamoto no Raikou",
         "category": "character",
-        "encrypted_count": "fVFiaw==",
-        "copyright": "JoJo's Bizarre Adventure",
-        "material": "Manga",
-        "image_reference": "https://static.jojowiki.com/images/thumb/b/bd/latest/20221006234855/Jonathan_Infobox_Manga.png/800px-Jonathan_Infobox_Manga.png"
+        "encrypted_count": "eVNuYg==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://img10.reactor.cc/pics/post/full/Jjune-Anime-Artist-Anime-minamoto-no-raikou-(fategrand-order)-3857226.jpeg"
       },
       "tag2": {
+        "id": "t0785",
+        "name": "black_rock_shooter_(character)",
+        "proper_name": "Black Rock Shooter",
+        "category": "character",
+        "encrypted_count": "eldlbA==",
+        "copyright": "Black Rock Shooter",
+        "material": "Anime",
+        "image_reference": "https://vignette.wikia.nocookie.net/familiar-hda/images/b/b1/Black-Rock-Shooter-black-rock-shooter-vocaloid-30894748-1365-1142.png/revision/latest?cb=20130711194915&path-prefix=es"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0118",
+        "name": "my_little_pony",
+        "proper_name": "My Little Pony",
+        "category": "copyright",
+        "encrypted_count": "e1Vvbw==",
+        "copyright": "My Little Pony",
+        "material": "TV Show",
+        "image_reference": "https://logos-world.net/wp-content/uploads/2023/04/My-Little-Pony-Logo-2016.png"
+      },
+      "tag2": {
+        "id": "t0869",
+        "name": "inui_toko",
+        "proper_name": "Inui Toko",
+        "category": "character",
+        "encrypted_count": "fFFibA==",
+        "copyright": "Nijisanji",
+        "material": "Virtual Youtubers",
+        "image_reference": "https://i.redd.it/rlnho8qn71871.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0355",
+        "name": "isokaze_(kancolle)",
+        "proper_name": "Isokaze",
+        "category": "character",
+        "encrypted_count": "fFJkYg==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.zerochan.net/Isokaze.(Kantai.Collection).full.2420339.png"
+      },
+      "tag2": {
+        "id": "t0180",
+        "name": "tokitsukaze_(kancolle)",
+        "proper_name": "Tokitsukaze",
+        "category": "character",
+        "encrypted_count": "fFxgaQ==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.zerochan.net/Tokitsukaze.(Kantai.Collection).full.2191858.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0908",
+        "name": "hanako_(blue_archive)",
+        "proper_name": "Hanako",
+        "category": "character",
+        "encrypted_count": "eFVvbA==",
+        "copyright": "Blue Archive",
+        "material": "Video Game",
+        "image_reference": "https://static.wikitide.net/bluearchivewiki/thumb/9/9c/Hanako.png/399px-Hanako.png"
+      },
+      "tag2": {
+        "id": "t0332",
+        "name": "luigi",
+        "proper_name": "Luigi",
+        "category": "character",
+        "encrypted_count": "eldnaA==",
+        "copyright": "Nintendo",
+        "material": "Video Game",
+        "image_reference": "https://vignette.wikia.nocookie.net/nintendo/images/0/0a/MP10_Luigi.png/revision/latest?cb=20170626025223&path-prefix=en"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0714",
+        "name": "verniy_(kancolle)",
+        "proper_name": "Verniy",
+        "category": "character",
+        "encrypted_count": "elRuaQ==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://yksk.kancollewiki.net/w/images/thumb/5/5e/Ship_Card_Verniy.png/218px-Ship_Card_Verniy.png"
+      },
+      "tag2": {
+        "id": "t0440",
+        "name": "taigei_(kancolle)",
+        "proper_name": "Taigei",
+        "category": "character",
+        "encrypted_count": "fFFlYw==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://ami.animecharactersdatabase.com/uploads/chars/6186-310248996.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0694",
+        "name": "cookie_run",
+        "proper_name": "Cookie Run",
+        "category": "copyright",
+        "encrypted_count": "e1ZmaA==",
+        "copyright": "Cookie Run",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/logopedia/images/1/1f/Cookie_Run_series_logo.png/revision/latest/scale-to-width-down/1200?cb=20211123144049"
+      },
+      "tag2": {
+        "id": "t0510",
+        "name": "watashi_ga_motenai_no_wa_dou_kangaetemo_omaera_ga_warui!",
+        "proper_name": "Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui!",
+        "category": "copyright",
+        "encrypted_count": "eFBlbg==",
+        "copyright": "Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui!",
+        "material": "Light Novel",
+        "image_reference": "https://i.pinimg.com/originals/7d/ce/f7/7dcef7efe40b9739963376bb23afa323.jpg"
+      }
+    },
+    {
+      "tag1": {
         "id": "t0820",
         "name": "kaedehara_kazuha",
         "proper_name": "Kaedehara Kazuha",
@@ -49,182 +171,58 @@ const DAILY_GAME_DATA = {
         "copyright": "Genshin Impact",
         "material": "Video Game",
         "image_reference": "https://static.wikia.nocookie.net/genshin-impact/images/a/a5/Kazuha_Karte.png/revision/latest?cb=20211123185236&path-prefix=de"
+      },
+      "tag2": {
+        "id": "t0036",
+        "name": "usami_sumireko",
+        "proper_name": "Usami Sumireko",
+        "category": "character",
+        "encrypted_count": "fFJnaA==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/vsbattles/images/d/d8/Th145Sumireko.png/revision/latest?cb=20151127030013"
       }
     },
     {
       "tag1": {
-        "id": "t0637",
-        "name": "golden_kamuy",
-        "proper_name": "Golden Kamuy",
-        "category": "copyright",
-        "encrypted_count": "elxnbg==",
-        "copyright": "Golden Kamuy",
-        "material": "Manga",
-        "image_reference": "https://image.tmdb.org/t/p/original/8pvA8HCjwF0JwNSRThHmft6pO73.png"
+        "id": "t0481",
+        "name": "ookami_mio",
+        "proper_name": "Ookami Mio",
+        "category": "character",
+        "encrypted_count": "eFxmbQ==",
+        "copyright": "Hololive",
+        "material": "Virtual Youtubers",
+        "image_reference": "https://static.wikia.nocookie.net/hololivevtuber/images/1/18/Ookami_Mio_Portrait.png/revision/latest?cb=20200616012840"
       },
       "tag2": {
-        "id": "t0659",
-        "name": "kasumi_(kancolle)",
-        "proper_name": "Kasumi",
+        "id": "t0779",
+        "name": "anyoji_hime",
+        "proper_name": "Anyoji Hime",
         "category": "character",
-        "encrypted_count": "elFibQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/p__/images/6/6b/Kasumi.png/revision/latest?cb=20150606171159&path-prefix=protagonist"
+        "encrypted_count": "fVduaA==",
+        "image_reference": "https://static.wikia.nocookie.net/love-live/images/f/fb/Hime_Anyoji_2025.png/revision/latest/scale-to-width-down/250?cb=20250410121127"
       }
     },
     {
       "tag1": {
-        "id": "t0505",
-        "name": "cu_chulainn_(fate)",
-        "proper_name": "Cu Chulainn",
+        "id": "t0312",
+        "name": "vodka_(umamusume)",
+        "proper_name": "Vodka",
         "category": "character",
-        "encrypted_count": "eFVmYg==",
-        "copyright": "Fate Series",
+        "encrypted_count": "fFZuaw==",
+        "copyright": "Uma Musume: Pretty Derby",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fate/images/a/ad/4a274112aa34354a36f3ca23bd4d7f51.jpg/revision/latest?cb=20170425162718&path-prefix=pl"
+        "image_reference": "https://s1.zerochan.net/Vodka.(Uma.Musume).600.3298337.jpg"
       },
       "tag2": {
-        "id": "t0851",
-        "name": "fischl_(genshin_impact)",
-        "proper_name": "Fischl",
+        "id": "t0213",
+        "name": "satou_kazuma",
+        "proper_name": "Kazuma Satou",
         "category": "character",
-        "encrypted_count": "elVkaA==",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/genshin-impact/images/c/c3/Character_Fischl_Full_Wish.png/revision/latest/scale-to-width-down/1200?cb=20220714030048&path-prefix=th"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0958",
-        "name": "steins;gate",
-        "proper_name": "Steins;Gate",
-        "category": "copyright",
-        "encrypted_count": "eFxhbA==",
-        "copyright": "Steins;Gate",
-        "material": "Visual Novel",
-        "image_reference": "https://m.media-amazon.com/images/M/MV5BZjI1YjZiMDUtZTI3MC00YTA5LWIzMmMtZmQ0NTZiYWM4NTYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-      },
-      "tag2": {
-        "id": "t0768",
-        "name": "taimanin_(series)",
-        "proper_name": "Taimanin Series",
-        "category": "copyright",
-        "encrypted_count": "fVNjYkk=",
-        "copyright": "Taimanin Series",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/anime/images/8/80/TA-logo.png/revision/latest?cb=20240303183926&path-prefix=pt-br"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0430",
-        "name": "emil_chronicle_online",
-        "proper_name": "Emil Chronicle Online",
-        "category": "copyright",
-        "encrypted_count": "fFJubw==",
-        "copyright": "Emil Chronicle Online",
-        "material": "Video Game",
-        "image_reference": "https://cdn.mobygames.com/covers/9924119-emil-chronicle-online-windows-front-cover.jpg"
-      },
-      "tag2": {
-        "id": "t0381",
-        "name": "amy_rose",
-        "proper_name": "Amy Rose",
-        "category": "character",
-        "encrypted_count": "elxuag==",
-        "copyright": "Sonic the Hedgehog",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/sonic/images/9/94/AmyRoseTSR.png/revision/latest?cb=20200229192419&path-prefix=es"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0347",
-        "name": "peroro_(blue_archive)",
-        "proper_name": "Peroro",
-        "category": "character",
-        "encrypted_count": "fFFibQ==",
-        "copyright": "Blue Archive",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/blue-archive/images/0/0d/Perorodzilla_Banner_1.png/revision/latest/scale-to-width-down/700?cb=20211028155953"
-      },
-      "tag2": {
-        "id": "t0237",
-        "name": "snk",
-        "proper_name": "Shingeki no Kyojin",
-        "category": "copyright",
-        "encrypted_count": "fFNubUU=",
-        "copyright": "Attack on Titan",
-        "material": "Manga",
-        "image_reference": "https://logos-world.net/wp-content/uploads/2022/01/Attack-on-Titan-Logo.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0300",
-        "name": "urakaze_(kancolle)",
-        "proper_name": "Urakaze",
-        "category": "character",
-        "encrypted_count": "fFxiYg==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Urakaze.(Kantai.Collection).full.4330635.jpg"
-      },
-      "tag2": {
-        "id": "t0544",
-        "name": "ash_ketchum",
-        "proper_name": "Ash Ketchum",
-        "category": "character",
-        "encrypted_count": "f1RgY0g=",
-        "copyright": "Pok\u00e9mon",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/pokemony/images/c/cd/Ash_JN.png/revision/latest?cb=20200723225043&path-prefix=pl"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0812",
-        "name": "takatsuki_yayoi",
-        "proper_name": "Takatsuki Yayoi",
-        "category": "character",
-        "encrypted_count": "elBhbA==",
-        "copyright": "The iDOLM@STER",
-        "material": "Video Game",
-        "image_reference": "https://project-imas.wiki/images/e/e1/MASTER_ARTIST_3_10.jpg"
-      },
-      "tag2": {
-        "id": "t0621",
-        "name": "caesar_anthonio_zeppeli",
-        "proper_name": "Caesar Anthonio Zeppeli",
-        "category": "character",
-        "encrypted_count": "elxmaw==",
-        "copyright": "JoJo's Bizarre Adventure",
-        "material": "Manga",
-        "image_reference": "https://static.jojowiki.com/images/thumb/2/23/latest/20200616234147/Caesar_Infobox_Anime.png/540px-Caesar_Infobox_Anime.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0917",
-        "name": "asuna_(bunny)_(blue_archive)",
-        "proper_name": "Asuna (Bunny)",
-        "category": "character",
-        "encrypted_count": "eFZgaw==",
-        "copyright": "Blue Archive",
-        "material": "Video Game",
-        "image_reference": "https://static.wikitide.net/bluearchivewiki/thumb/6/66/Asuna_(Bunny_Girl)_00.png/326px-Asuna_(Bunny_Girl)_00.png"
-      },
-      "tag2": {
-        "id": "t0343",
-        "name": "hatsuyuki_(kancolle)",
-        "proper_name": "Hatsuyuki",
-        "category": "character",
-        "encrypted_count": "fFZvaQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Hatsuyuki.(Kantai.Collection).full.2014249.jpg"
+        "encrypted_count": "fVdubQ==",
+        "copyright": "KonoSuba",
+        "material": "Light Novel",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/4/44/Kazuma_Sato.png"
       }
     }
   ]
