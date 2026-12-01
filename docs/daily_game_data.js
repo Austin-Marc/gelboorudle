@@ -1,226 +1,226 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-11-30T14:43:55.765742+00:00
-// Date: 2026-11-30
+// Generated on: 2026-12-01T22:04:13.340970+00:00
+// Date: 2026-12-01
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0809",
-        "name": "chloe_von_einzbern",
-        "proper_name": "Chloe von Einzbern",
-        "category": "character",
-        "encrypted_count": "e11gYw==",
-        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/7/7b/Kuro_2wei.png/revision/latest?cb=20161006151250"
+        "id": "t0367",
+        "name": "warcraft",
+        "proper_name": "Warcraft",
+        "category": "copyright",
+        "encrypted_count": "fFxnbg==",
+        "copyright": "Warcraft",
+        "material": "Video Game",
+        "image_reference": "https://logos-world.net/wp-content/uploads/2021/02/World-of-Warcraft-Logo-2004-present.png"
       },
       "tag2": {
-        "id": "t0104",
-        "name": "luna_child",
-        "proper_name": "Luna Child",
-        "category": "character",
-        "encrypted_count": "fFNvbw==",
-        "copyright": "Touhou Project",
+        "id": "t0230",
+        "name": "kid_icarus_uprising",
+        "proper_name": "Kid Icarus: Uprising",
+        "category": "copyright",
+        "encrypted_count": "elVvbw==",
+        "copyright": "Kid Icarus: Uprising",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/rwby/images/5/5c/WeissSchnee-V5C2.png/revision/latest?cb=20241205032544"
+        "image_reference": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsdlhz0SDnycIXAyHMifpNYjHFY6xq8cTkg2sR9Ff8zE9PQAbqyap13XnTJ0g4_WFdFg8WvA"
       }
     },
     {
       "tag1": {
-        "id": "t0446",
-        "name": "saten_ruiko",
-        "proper_name": "Saten Ruiko",
+        "id": "t0157",
+        "name": "my_little_pony:_friendship_is_magic",
+        "proper_name": "My Little Pony: Friendship Is Magic",
+        "category": "copyright",
+        "encrypted_count": "elJhag==",
+        "copyright": "My Little Pony",
+        "material": "TV Show",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0d/My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg/640px-My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg.png"
+      },
+      "tag2": {
+        "id": "t0068",
+        "name": "shimada_arisu",
+        "proper_name": "Shimada Arisu",
         "category": "character",
-        "encrypted_count": "fVRubg==",
-        "copyright": "Toaru Series",
+        "encrypted_count": "fVBubQ==",
+        "copyright": "Girls Und Panzer",
         "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/to-aru-majutsu-no-index/images/7/7f/Saten_Ruiko_Winter_Clothing_(Anime).png/revision/latest?cb=20200814135039"
-      },
-      "tag2": {
-        "id": "t0601",
-        "name": "midori_(blue_archive)",
-        "proper_name": "Midori",
-        "category": "character",
-        "encrypted_count": "el1jbA==",
-        "copyright": "Blue Archive",
-        "material": "Video Game",
-        "image_reference": "https://static.wikitide.net/bluearchivewiki/e/ee/Midori.png?version=aec01d62bf6034e8c2582827b8eb2a2c"
+        "image_reference": "https://static.wikia.nocookie.net/charactah-account/images/a/a6/Arisu_Shimada_Render_01.png/revision/latest/scale-to-width-down/206?cb=20240316075811"
       }
     },
     {
       "tag1": {
-        "id": "t0109",
-        "name": "weiss_schnee",
-        "proper_name": "Weiss Schnee",
+        "id": "t0385",
+        "name": "yang_xiao_long",
+        "proper_name": "Yang Xiao Long",
         "category": "character",
-        "encrypted_count": "elNkbQ==",
+        "encrypted_count": "elVlaA==",
         "copyright": "RWBY",
         "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/rwby/images/5/5c/WeissSchnee-V5C2.png/revision/latest?cb=20241205032544"
+        "image_reference": "https://static.wikia.nocookie.net/rwby/images/8/89/Yang-v8-infobox.png/revision/latest/scale-to-width-down/1200?cb=20200726010350"
       },
       "tag2": {
-        "id": "t0439",
-        "name": "cheval_grand_(umamusume)",
-        "proper_name": "Cheval Grand",
+        "id": "t0249",
+        "name": "asakura_toru",
+        "proper_name": "Asakura Toru",
         "category": "character",
-        "encrypted_count": "fFZnaQ==",
-        "copyright": "Umamusume",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/umamusume/images/6/64/Cheval_Grand_%28Race%29.png/revision/latest?cb=20240728193832"
+        "encrypted_count": "fVRjYw==",
+        "image_reference": "https://image.shinycolors.wiki/thumb/2/2d/ToruProfile.png/400px-ToruProfile.png"
       }
     },
     {
       "tag1": {
-        "id": "t0692",
-        "name": "miyamoto_musashi_(fate)",
-        "proper_name": "Miyamoto Musashi",
+        "id": "t0355",
+        "name": "isokaze_(kancolle)",
+        "proper_name": "Isokaze",
         "category": "character",
-        "encrypted_count": "e1dvag==",
-        "copyright": "Fate Series",
+        "encrypted_count": "fFJkYg==",
+        "copyright": "Kantai Collection",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fategrandorder/images/c/c2/S153_Stage1.webp/revision/latest?cb=20220911082704"
+        "image_reference": "https://static.zerochan.net/Isokaze.(Kantai.Collection).full.2420339.png"
       },
       "tag2": {
-        "id": "t0643",
-        "name": "kosaka_honoka",
-        "proper_name": "Kosaka Honoka",
+        "id": "t0413",
+        "name": "makinami_mari_illustrious",
+        "proper_name": "Makinami Mari Illustrious",
         "category": "character",
-        "encrypted_count": "eVVnbA==",
-        "copyright": "Love Live!",
+        "encrypted_count": "fVFibA==",
+        "copyright": "Neon Genesis Evangelion",
         "material": "Anime",
-        "image_reference": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtaWWcxlRz4wHbM_ZoGliMXb7LE18vs8kMZA&s"
+        "image_reference": "https://static.zerochan.net/Makinami.Mari.Illustrious.full.2292748.png"
       }
     },
     {
       "tag1": {
-        "id": "t0683",
-        "name": "lucina_(fire_emblem)",
-        "proper_name": "Lucina",
+        "id": "t0267",
+        "name": "akizuki_ritsuko",
+        "proper_name": "Akizuki Ritsuko",
         "category": "character",
-        "encrypted_count": "eFJmYg==",
-        "copyright": "Fire Emblem",
+        "encrypted_count": "fVVvYg==",
+        "copyright": "The iDOLM@STER",
         "material": "Video Game",
-        "image_reference": "https://cdn.fireemblemwiki.org/c/c4/FEA_Lucina_03.png"
+        "image_reference": "https://project-imas.wiki/images/c/c1/MASTER_ARTIST_4_09.png"
       },
       "tag2": {
-        "id": "t0940",
-        "name": "iseri_nina",
-        "proper_name": "Iseri Nina",
-        "category": "character",
-        "encrypted_count": "e1dubg==",
-        "image_reference": "https://static.wikitide.net/saimoewiki/thumb/1/11/Nina_Iseri_wiki_pfp.png/280px-Nina_Iseri_wiki_pfp.png"
+        "id": "t0617",
+        "name": "lobotomy_corporation",
+        "proper_name": "Lobotomy Corporation",
+        "category": "copyright",
+        "encrypted_count": "elxnaw==",
+        "copyright": "Lobotomy Corporation",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/tetisketunia/images/2/2f/L._Corp.png/revision/latest?cb=20230526190738&path-prefix=es"
       }
     },
     {
       "tag1": {
-        "id": "t0897",
-        "name": "ryougi_shiki",
-        "proper_name": "Ryougi Shiki",
+        "id": "t0046",
+        "name": "unicorn_(azur_lane)",
+        "proper_name": "Unicorn",
         "category": "character",
-        "encrypted_count": "fFJgbQ==",
-        "copyright": "Kara no Kyoukai",
+        "encrypted_count": "fVJhbA==",
+        "copyright": "Azur Lane",
+        "material": "Video Game",
+        "image_reference": "https://azurlane.netojuu.com/images/b/b6/UnicornKai.png"
+      },
+      "tag2": {
+        "id": "t0444",
+        "name": "akagi_miria",
+        "proper_name": "Akagi Miria",
+        "category": "character",
+        "encrypted_count": "fVRjaw==",
+        "image_reference": "https://static.wikia.nocookie.net/deresute/images/1/12/Miria_N.jpg/revision/latest?cb=20160919163515&path-prefix=it"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0899",
+        "name": "mutsuki_(kancolle)",
+        "proper_name": "Mutsuki",
+        "category": "character",
+        "encrypted_count": "fFdlaA==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/yuripedia/images/3/3b/Mutsuki_Full.png/revision/latest?cb=20220315180837"
+      },
+      "tag2": {
+        "id": "t0119",
+        "name": "maria-sama_ga_miteru",
+        "proper_name": "Maria-sama ga Miteru",
+        "category": "copyright",
+        "encrypted_count": "fVFmbA==",
+        "copyright": "Maria-sama ga Miteru",
         "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/p__/images/5/51/IMG_0883.png/revision/latest?cb=20171124001349&path-prefix=protagonist"
-      },
-      "tag2": {
-        "id": "t0001",
-        "name": "touhou",
-        "proper_name": "Touhou",
-        "category": "copyright",
-        "encrypted_count": "d1VjbkQH",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0715/4f2d148d417cc5876bdfd62734c716c2c82c5017d413df3a.png"
+        "image_reference": "https://static.wikia.nocookie.net/animeland-index/images/6/6a/Maria_sama_ga_miteru.jpg/revision/latest?cb=20220526195420&path-prefix=fr"
       }
     },
     {
       "tag1": {
-        "id": "t0838",
-        "name": "hestia_(danmachi)",
-        "proper_name": "Hestia",
-        "category": "character",
-        "encrypted_count": "e1Rmbg==",
-        "copyright": "DanMachi",
-        "material": "Light Novel",
-        "image_reference": "https://static.zerochan.net/Hestia.(DanMachi).full.2789461.png"
+        "id": "t0030",
+        "name": "mahou_shoujo_madoka_magica_(anime)",
+        "proper_name": "Mahou Shoujo Madoka Magica",
+        "category": "copyright",
+        "encrypted_count": "el1vYkQ=",
+        "copyright": "Mahou Shoujo Madoka Magica",
+        "material": "Anime",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/f/fc/MadokaBD.jpg"
       },
       "tag2": {
-        "id": "t0682",
-        "name": "pokemon_rse",
-        "proper_name": "Pokemon Ruby/Sapphire/Emerald",
+        "id": "t0226",
+        "name": "yuri!!!_on_ice",
+        "proper_name": "Yuri!!! on ICE",
         "category": "copyright",
-        "encrypted_count": "dlxvaA==",
-        "copyright": "Pokemon",
-        "material": "Video Game",
-        "image_reference": "https://logowik.com/content/uploads/images/pokemon-ruby-sapphire8525.logowik.com.webp"
+        "encrypted_count": "fVdnbA==",
+        "copyright": "Yuri!!! on ICE",
+        "material": "Anime",
+        "image_reference": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU6YWsFdsN90j7jwUoV9LzaEFb96hoevDz1A--O3VGX_DqgBhW4Zj1pJGBIwN25bKoiUybLw"
       }
     },
     {
       "tag1": {
-        "id": "t0699",
-        "name": "nakiri_ayame",
-        "proper_name": "Nakiri Ayame",
+        "id": "t0741",
+        "name": "nozomi_(blue_archive)",
+        "proper_name": "Nozomi",
         "category": "character",
-        "encrypted_count": "elNvaQ==",
+        "encrypted_count": "elBnaw==",
+        "copyright": "Blue Archive",
+        "material": "Video Game",
+        "image_reference": "https://static.wikitide.net/bluearchivewiki/0/0b/Nozomi.png?version=5b03c5a5d159b8b68eb6287e9738dace"
+      },
+      "tag2": {
+        "id": "t0105",
+        "name": "nakano_yotsuba",
+        "proper_name": "Nakano Yotsuba",
+        "category": "character",
+        "encrypted_count": "fVJhbg==",
+        "copyright": "The Quintessential Quintuplets",
+        "material": "Manga",
+        "image_reference": "https://static.wikia.nocookie.net/5toubun-no-hanayome/images/3/35/Yotsuba_Nakano_FULL_BODY.png/revision/latest?cb=20210518124701"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0637",
+        "name": "golden_kamuy",
+        "proper_name": "Golden Kamuy",
+        "category": "copyright",
+        "encrypted_count": "elxnbg==",
+        "copyright": "Golden Kamuy",
+        "material": "Manga",
+        "image_reference": "https://image.tmdb.org/t/p/original/8pvA8HCjwF0JwNSRThHmft6pO73.png"
+      },
+      "tag2": {
+        "id": "t0515",
+        "name": "sakamata_chloe",
+        "proper_name": "Sakamata Chloe",
+        "category": "character",
+        "encrypted_count": "eFBgbQ==",
         "copyright": "Hololive",
         "material": "Virtual Youtubers",
-        "image_reference": "https://static.wikia.nocookie.net/hololivevtuber/images/6/6a/Nakiri_Ayame_October_'24_3D.png/revision/latest?cb=20241022205421"
-      },
-      "tag2": {
-        "id": "t0227",
-        "name": "futari_wa_precure",
-        "proper_name": "Futari wa Precure",
-        "category": "copyright",
-        "encrypted_count": "elZlYw==",
-        "copyright": "Futari wa Precure",
-        "material": "Anime",
-        "image_reference": "https://vignette.wikia.nocookie.net/prettycure/images/7/77/Futari_wa_Pretty_Cure_logo.png/revision/latest?cb=20141115204151&path-prefix=es"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0346",
-        "name": "sumino_takumi",
-        "proper_name": "Sumino Takumi",
-        "category": "character",
-        "encrypted_count": "fVxjbQ==",
-        "copyright": "KonoSuba: God's Blessing on This Wonderful World!",
-        "material": "Light Novel",
-        "image_reference": "https://store.crunchyroll.com/on/demandware.static/-/Sites-crunchyroll-master-catalog/default/dw2bb73cab/rightstuf/9781975371135_manga-konosuba-gods-blessing-on-this-wonderful-world-fantastic-days-novel-primary.jpg"
-      },
-      "tag2": {
-        "id": "t0212",
-        "name": "fusou_(kancolle)",
-        "proper_name": "Fusou",
-        "category": "character",
-        "encrypted_count": "fFNgbw==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Fusou.(Kantai.Collection).full.4129880.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0656",
-        "name": "sparkle_(honkai:_star_rail)",
-        "proper_name": "Sparkle",
-        "category": "character",
-        "encrypted_count": "el1hbQ==",
-        "copyright": "Honkai: Star Rail",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Sparkle.(Honkai.Star.Rail).full.4102087.jpg"
-      },
-      "tag2": {
-        "id": "t0107",
-        "name": "ayase_momo",
-        "proper_name": "Ayase Momo",
-        "category": "character",
-        "encrypted_count": "fV1maQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/theunitedorganizationtoonsheroes/images/7/78/Momo_Anime_Concept_Art.webp/revision/latest/scale-to-width-down/178?cb=20241024083841"
+        "image_reference": "https://static.wikitide.net/hololivewiki/thumb/6/61/Sakamata_Chloe_-_Portrait_01.png/800px-Sakamata_Chloe_-_Portrait_01.png"
       }
     }
   ]
