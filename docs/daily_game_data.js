@@ -1,230 +1,228 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-06T12:45:45.976124+00:00
-// Date: 2026-12-06
+// Generated on: 2026-12-07T14:28:12.178622+00:00
+// Date: 2026-12-07
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0323",
-        "name": "working!!",
-        "proper_name": "Working!!",
-        "category": "copyright",
-        "encrypted_count": "fVFkaQ==",
-        "copyright": "Working!!",
+        "id": "t0947",
+        "name": "midoriya_izuku",
+        "proper_name": "Izuku Midoriya",
+        "category": "character",
+        "encrypted_count": "d1ViaQ==",
+        "copyright": "My Hero Academia",
+        "material": "Manga",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/d/db/Izuku_Midoriya_%28My_Hero_Academia_character%29.png"
+      },
+      "tag2": {
+        "id": "t0298",
+        "name": "hayami_kanade",
+        "proper_name": "Hayami Kanade",
+        "category": "character",
+        "encrypted_count": "fF1kaw==",
+        "copyright": "IdolMaster Cinderella Girls",
         "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/logopedia/images/c/cf/Working.jpg/revision/latest?cb=20140424011312"
-      },
-      "tag2": {
-        "id": "t0700",
-        "name": "atago_(azur_lane)",
-        "proper_name": "Atago",
-        "category": "character",
-        "encrypted_count": "el1jbQ==",
-        "copyright": "Azur Lane",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Atago.full.2425019.png"
+        "image_reference": "https://static.wikia.nocookie.net/cinderella-girls/images/d/d1/200037R-Hayami-Kanade-Cool.png/revision/latest?cb=20180905181124"
       }
     },
     {
       "tag1": {
-        "id": "t0296",
-        "name": "zhu_yuan",
-        "proper_name": "Zhu Yuan",
-        "category": "character",
-        "encrypted_count": "fFxvYw==",
-        "copyright": "Zenless Zone Zero",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Zhu.Yuan.full.4253676.jpg"
+        "id": "t0874",
+        "name": "dragon_ball_(classic)",
+        "proper_name": "Dragon Ball (Classic)",
+        "category": "copyright",
+        "encrypted_count": "fVRnbQ==",
+        "copyright": "Dragon Ball",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/logopedia/images/8/81/Dragonball_Anime-Serie_Original-Logo.svg/revision/latest?cb=20190209043952"
       },
       "tag2": {
-        "id": "t0832",
-        "name": "giorno_giovanna",
-        "proper_name": "Giorno Giovanna",
+        "id": "t0384",
+        "name": "chitanda_eru",
+        "proper_name": "Chitanda Eru",
         "category": "character",
-        "encrypted_count": "fV1hag==",
-        "copyright": "JoJo's Bizarre Adventure",
-        "material": "Manga",
-        "image_reference": "https://static.jojowiki.com/images/thumb/4/4a/latest/20210422070411/Giorno_Giovanna_Infobox_Anime.png/400px-Giorno_Giovanna_Infobox_Anime.png"
+        "encrypted_count": "fFxibA==",
+        "copyright": "Hyouka",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/hyouka/images/0/0f/Chitanda_eru.jpg/revision/latest/scale-to-width-down/1200?cb=20161113165236&path-prefix=vi"
       }
     },
     {
       "tag1": {
-        "id": "t0704",
-        "name": "raiden_mei",
-        "proper_name": "Raiden Mei",
+        "id": "t0128",
+        "name": "omori_(omori)",
+        "proper_name": "Omori",
         "category": "character",
-        "encrypted_count": "elFmbg==",
-        "copyright": "Honkai Impact 3rd",
+        "encrypted_count": "fVRibA==",
+        "copyright": "Omori",
         "material": "Video Game",
-        "image_reference": "https://gamepedia.cursecdn.com/honkaiimpact3_gamepedia_en/c/c6/Crimson_Impulse.png"
+        "image_reference": "https://static.wikia.nocookie.net/omori/images/c/ce/Group_hug_dw.gif/revision/latest?cb=20220217114528&path-prefix=zh"
       },
       "tag2": {
-        "id": "t0409",
-        "name": "jeanne_d'arc_alter_(swimsuit_berserker)_(fate)",
-        "proper_name": "Jeanne d'Arc Alter (Swimsuit Berserker)",
+        "id": "t0159",
+        "name": "miura_azusa",
+        "proper_name": "Miura Azusa",
         "category": "character",
-        "encrypted_count": "eldhbQ==",
-        "copyright": "Fate Series",
+        "encrypted_count": "fVNhaQ==",
+        "copyright": "The Idolmaster",
         "material": "Video Game",
-        "image_reference": "https://pbs.twimg.com/media/F5bt4ELbIAAhnjv.jpg"
+        "image_reference": "https://project-imas.wiki/images/6/67/MASTER_ARTIST_3_11.jpg"
       }
     },
     {
       "tag1": {
-        "id": "t0403",
-        "name": "rotom_phone",
-        "proper_name": "Rotom Phone",
-        "category": "character",
-        "encrypted_count": "fFxlbg==",
-        "copyright": "Pok\u00e9mon",
-        "material": "Video Game",
-        "image_reference": "https://vignette.wikia.nocookie.net/pokemon/images/2/23/Rotom_Phone.png/revision/latest/scale-to-width-down/2000?cb=20200627164134"
-      },
-      "tag2": {
-        "id": "t0562",
-        "name": "nico_robin",
-        "proper_name": "Nico Robin",
-        "category": "character",
-        "encrypted_count": "f1FuYkE=",
-        "copyright": "One Piece",
-        "material": "Manga",
-        "image_reference": "https://vignette.wikia.nocookie.net/onepiece/images/3/3f/470853-render_nicorobin.png/revision/latest?cb=20130913194656&path-prefix=pt"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0506",
-        "name": "shirogane_noel",
-        "proper_name": "Shirogane Noel",
-        "category": "character",
-        "encrypted_count": "eFJkaA==",
+        "id": "t0007",
+        "name": "hololive",
+        "proper_name": "Hololive",
+        "category": "copyright",
+        "encrypted_count": "fFNibEAH",
         "copyright": "Hololive Production",
         "material": "Virtual Youtubers",
-        "image_reference": "https://static.wikia.nocookie.net/hololivevtuber/images/d/d1/Shirogane_Noel_3D.png/revision/latest?cb=20240901173516"
+        "image_reference": "https://static.wikia.nocookie.net/hololivevtuber/images/f/fc/Hololive_production_Logo.png/revision/latest/scale-to-width-down/1200?cb=20200703020700"
       },
       "tag2": {
-        "id": "t0143",
-        "name": "jougasaki_rika",
-        "proper_name": "Jougasaki Rika",
+        "id": "t0162",
+        "name": "satonaka_chie",
+        "proper_name": "Satonaka Chie",
         "category": "character",
-        "encrypted_count": "fVNmaQ==",
-        "copyright": "The iDOLM@STER",
+        "encrypted_count": "elVhaw==",
+        "copyright": "Persona",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/idolmaster/images/1/17/R_Rare_Rika_Jougasaki_Unawakened.jpg/revision/latest?cb=20181107025154"
+        "image_reference": "https://static.wikia.nocookie.net/megamitensei/images/c/c6/Chie_Satonaka.png/revision/latest/scale-to-width-down/1200?cb=20230208003757"
       }
     },
     {
       "tag1": {
-        "id": "t0442",
-        "name": "mash_kyrielight_(dangerous_beast)",
-        "proper_name": "Mash Kyrielight",
+        "id": "t0262",
+        "name": "boko_(girls_und_panzer)",
+        "proper_name": "Boko",
         "category": "character",
-        "encrypted_count": "fFJkag==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://static.tvtropes.org/pmwiki/pub/images/mash_2.png"
+        "encrypted_count": "fFFvYw==",
+        "copyright": "Girls und Panzer",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/gup/images/b/b2/Bokobokoboko.png/revision/latest?cb=20170213013833"
       },
       "tag2": {
-        "id": "t0781",
-        "name": "kiso_(kancolle)",
-        "proper_name": "Kiso",
+        "id": "t0625",
+        "name": "roronoa_zoro",
+        "proper_name": "Roronoa Zoro",
         "category": "character",
-        "encrypted_count": "fVNjbQ==",
+        "encrypted_count": "eVBgYw==",
+        "copyright": "One Piece",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/onepiece/images/5/52/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20141008195159"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0142",
+        "name": "common_raccoon_(kemono_friends)",
+        "proper_name": "Common Raccoon",
+        "category": "character",
+        "encrypted_count": "fF1mbQ==",
+        "copyright": "Kemono Friends",
+        "material": "Anime",
+        "image_reference": "https://s1.zerochan.net/Common.Raccoon.(Kemono.Friends).600.3421032.jpg"
+      },
+      "tag2": {
+        "id": "t0249",
+        "name": "asakura_toru",
+        "proper_name": "Asakura Toru",
+        "category": "character",
+        "encrypted_count": "fVRjYw==",
+        "image_reference": "https://image.shinycolors.wiki/thumb/2/2d/ToruProfile.png/400px-ToruProfile.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0632",
+        "name": "deltarune",
+        "proper_name": "Deltarune",
+        "category": "copyright",
+        "encrypted_count": "e1Vkbg==",
+        "copyright": "Deltarune",
+        "material": "Video Game",
+        "image_reference": "https://ninos.kiddle.co/images/thumb/4/43/Deltarune_vector_logo.svg/799px-Deltarune_vector_logo.svg.png"
+      },
+      "tag2": {
+        "id": "t0512",
+        "name": "archer_(fate)",
+        "proper_name": "Archer",
+        "category": "character",
+        "encrypted_count": "eFRjaQ==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://i.pinimg.com/originals/e8/20/5c/e8205ca482a287c18acad24d1da3d9d8.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0939",
+        "name": "shenhe_(genshin_impact)",
+        "proper_name": "Shenhe",
+        "category": "character",
+        "encrypted_count": "eFBvaw==",
+        "copyright": "Genshin Impact",
+        "material": "Video Game",
+        "image_reference": "https://genshinimpact.wiki.fextralife.com/file/Genshin-Impact/shenhe-character-portrait-genshin-impact-wiki-guide-200px.png"
+      },
+      "tag2": {
+        "id": "t0727",
+        "name": "shoujo_kageki_revue_starlight",
+        "proper_name": "Shoujo Kageki Revue Starlight",
+        "category": "copyright",
+        "encrypted_count": "elxhbg==",
+        "copyright": "Shoujo Kageki Revue Starlight",
+        "material": "Anime",
+        "image_reference": "https://tl.vhv.rs/dpng/s/583-5832892_shoujo-kageki-revue-starlight-logo-hd-png-download.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0654",
+        "name": "xenoblade_chronicles_3",
+        "proper_name": "Xenoblade Chronicles 3",
+        "category": "copyright",
+        "encrypted_count": "e11hag==",
+        "copyright": "Xenoblade Chronicles",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/logopedia/images/5/52/Xenoblade_Chronicles_3_HQ_Logo.png/revision/latest/scale-to-width-down/1200?cb=20221119001600"
+      },
+      "tag2": {
+        "id": "t0746",
+        "name": "yelan_(genshin_impact)",
+        "proper_name": "Yelan",
+        "category": "character",
+        "encrypted_count": "elJhYw==",
+        "copyright": "Genshin Impact",
+        "material": "Video Game",
+        "image_reference": "https://static.actugaming.net/media/2022/05/genshin-impact-yelan.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0460",
+        "name": "awa_subaru",
+        "proper_name": "Awa Subaru",
+        "category": "character",
+        "encrypted_count": "fFdlbw==",
+        "copyright": "Girls Band Cry",
+        "material": "Anime",
+        "image_reference": "https://external-preview.redd.it/McQKncRvPg9PgZzuZT2aJOs6zyuoVsQUkm9xKNW1yxs.jpg?width=1080&crop=smart&auto=webp&s=d1ee8796a59e9dfa172c9d4e35e2e149802c8734"
+      },
+      "tag2": {
+        "id": "t0582",
+        "name": "takao_(kancolle)",
+        "proper_name": "Takao",
+        "category": "character",
+        "encrypted_count": "e1Fuag==",
         "copyright": "Kantai Collection",
         "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Kiso.(Kantai.Collection).full.1763723.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0364",
-        "name": "black_survival",
-        "proper_name": "Black Survival",
-        "category": "copyright",
-        "encrypted_count": "fFxibw==",
-        "copyright": "Black Survival",
-        "material": "Video Game",
-        "image_reference": "https://www.kindpng.com/picc/m/227-2274467_black-survival-game-logo-hd-png-download.png"
-      },
-      "tag2": {
-        "id": "t0109",
-        "name": "weiss_schnee",
-        "proper_name": "Weiss Schnee",
-        "category": "character",
-        "encrypted_count": "elNkbQ==",
-        "copyright": "RWBY",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/rwby/images/5/5c/WeissSchnee-V5C2.png/revision/latest?cb=20241205032544"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0549",
-        "name": "x-men",
-        "proper_name": "X-Men",
-        "category": "copyright",
-        "encrypted_count": "eFdmYw==",
-        "copyright": "X-Men",
-        "material": "Comic",
-        "image_reference": "https://logopoppin.com/wp-content/uploads/2023/08/X-Men-logo-iteration-1969.webp"
-      },
-      "tag2": {
-        "id": "t0604",
-        "name": "okita_souji_(koha-ace)",
-        "proper_name": "Okita Souji",
-        "category": "character",
-        "encrypted_count": "e1NgbA==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://i.pinimg.com/originals/be/5c/4d/be5c4d182c79b9fa602ffa6537784489.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0962",
-        "name": "anya_(spy_x_family)",
-        "proper_name": "Anya Forger",
-        "category": "character",
-        "encrypted_count": "eV1maQ==",
-        "copyright": "Spy x Family",
-        "material": "Manga",
-        "image_reference": "https://static.wikia.nocookie.net/spy-x-family/images/f/ff/Anya_Forger_Anime.png/revision/latest?cb=20220611184611&path-prefix=fr"
-      },
-      "tag2": {
-        "id": "t0092",
-        "name": "eren_yeager",
-        "proper_name": "Eren Yeager",
-        "category": "character",
-        "encrypted_count": "fV1uYw==",
-        "copyright": "Attack on Titan",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/shingekinokyojin/images/a/a1/Eren_Jaeger_%28Anime%29_character_image.png/revision/latest?cb=20220123225500"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0133",
-        "name": "nitocris_(fate)",
-        "proper_name": "Nitocris",
-        "category": "character",
-        "encrypted_count": "fVdmaw==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fatedomination/images/4/44/Catalyst_Nitocris.png/revision/latest?cb=20230702184029"
-      },
-      "tag2": {
-        "id": "t0112",
-        "name": "project_diva_(series)",
-        "proper_name": "Project Diva Series",
-        "category": "copyright",
-        "encrypted_count": "fFNibg==",
-        "copyright": "Project Diva Series",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/ruben-the-hedgehog-official/images/4/48/HMPD_Logo.png/revision/latest?cb=20170808141524"
+        "image_reference": "https://static.wikia.nocookie.net/yuripedia/images/f/ff/Takao_Full.png/revision/latest?cb=20210612202442"
       }
     }
   ]
