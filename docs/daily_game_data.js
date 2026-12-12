@@ -1,230 +1,229 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-11T20:18:16.920842+00:00
-// Date: 2026-12-11
+// Generated on: 2026-12-12T19:06:55.756795+00:00
+// Date: 2026-12-12
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0047",
-        "name": "akari_(pokemon)",
-        "proper_name": "Akari",
+        "id": "t0042",
+        "name": "shiroko_terror_(blue_archive)",
+        "proper_name": "Shiroko Terror",
         "category": "character",
-        "encrypted_count": "fV1jaQ==",
-        "copyright": "Pokemon",
-        "material": "Video Game",
-        "image_reference": "https://archives.bulbagarden.net/media/upload/thumb/3/38/Legends_Arceus_Akari.png/1200px-Legends_Arceus_Akari.png"
-      },
-      "tag2": {
-        "id": "t0270",
-        "name": "izumi_sagiri",
-        "proper_name": "Izumi Sagiri",
-        "category": "character",
-        "encrypted_count": "fVNvbA==",
-        "copyright": "Eromanga Sensei",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/eromanga/images/1/19/Sagiri_Izumi_anime.jpg/revision/latest?cb=20211121182256"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0375",
-        "name": "hilda_valentine_goneril",
-        "proper_name": "Hilda Valentine Goneril",
-        "category": "character",
-        "encrypted_count": "fVBgYw==",
-        "copyright": "Fire Emblem",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fireemblem/images/c/c6/Hilda_Portr\u00e4t.png/revision/latest?cb=20201210095142&path-prefix=de"
-      },
-      "tag2": {
-        "id": "t0806",
-        "name": "minecraft",
-        "proper_name": "Minecraft",
-        "category": "copyright",
-        "encrypted_count": "elRhbw==",
-        "copyright": "Minecraft",
-        "material": "Video Game",
-        "image_reference": "https://www.symbols.com/images/symbol/1/2891_minecraft-wiki-logo.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0896",
-        "name": "fukumaru_koito",
-        "proper_name": "Fukumaru Koito",
-        "category": "character",
-        "encrypted_count": "fFBmaA==",
-        "copyright": "IdolMaster Shiny Colors",
-        "material": "Anime",
-        "image_reference": "https://image.shinycolors.wiki/8/85/KoitoProfile.png"
-      },
-      "tag2": {
-        "id": "t0531",
-        "name": "xiao_(genshin_impact)",
-        "proper_name": "Xiao",
-        "category": "character",
-        "encrypted_count": "e1FjYw==",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/genshin-impact/images/8/88/Character_Xiao_Card.jpg/revision/latest?cb=20220528232419&path-prefix=th"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0606",
-        "name": "serena_(pokemon)",
-        "proper_name": "Serena",
-        "category": "character",
-        "encrypted_count": "dlZnbg==",
-        "copyright": "Pok\u00e9mon",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/espokemon/images/7/7f/Serena_(anime_XY)_3.png/revision/latest?cb=20150527212218"
-      },
-      "tag2": {
-        "id": "t0008",
-        "name": "genshin_impact",
-        "proper_name": "Genshin Impact",
-        "category": "copyright",
-        "encrypted_count": "fFNla0gA",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2602/30935168a0f21b6710dc2bd7bb37c23ed937fb9fa747d84c.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0076",
-        "name": "karin_(bunny)_(blue_archive)",
-        "proper_name": "Karin (Bunny)",
-        "category": "character",
-        "encrypted_count": "fVJubg==",
+        "encrypted_count": "fVdvbg==",
         "copyright": "Blue Archive",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/blue-archive/images/d/de/Karin_Bunny_Girl_Portrait.png/revision/latest?cb=20211001143254"
+        "image_reference": "https://static.wikia.nocookie.net/villains/images/a/a1/Shiroko_Terror_Portrait.png/revision/latest?cb=20230309084121"
       },
       "tag2": {
-        "id": "t0443",
-        "name": "tsumiki_mikan",
-        "proper_name": "Tsumiki Mikan",
+        "id": "t0625",
+        "name": "roronoa_zoro",
+        "proper_name": "Roronoa Zoro",
         "category": "character",
-        "encrypted_count": "fFxiYw==",
-        "copyright": "Danganronpa",
-        "material": "Video Game",
-        "image_reference": "https://i.pinimg.com/736x/8d/d6/86/8dd686f3d14630bd560ec334b981be25.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0101",
-        "name": "kotomine_kirei",
-        "proper_name": "Kotomine Kirei",
-        "category": "character",
-        "encrypted_count": "fVdiaQ==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/a/aa/Kotomine_kirei.png/revision/latest?cb=20141019084245"
-      },
-      "tag2": {
-        "id": "t0069",
-        "name": "hiiragi_tsukasa",
-        "proper_name": "Hiiragi Tsukasa",
-        "category": "character",
-        "encrypted_count": "elVgYw==",
-        "copyright": "Lucky Star",
+        "encrypted_count": "eVBgYw==",
+        "copyright": "One Piece",
         "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/luckystar/images/9/92/Tsukasa-san.gif/revision/latest?cb=20120723133432"
+        "image_reference": "https://static.wikia.nocookie.net/onepiece/images/5/52/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20141008195159"
       }
     },
     {
       "tag1": {
-        "id": "t0901",
-        "name": "inugami_korone",
-        "proper_name": "Inugami Korone",
+        "id": "t0397",
+        "name": "lyrica_prismriver",
+        "proper_name": "Lyrica Prismriver",
         "category": "character",
-        "encrypted_count": "eFdmYg==",
-        "copyright": "Hololive",
-        "material": "Virtual Youtubers",
-        "image_reference": "https://static.wikia.nocookie.net/hololivevtuber/images/c/c6/Inugami_Korone_Portrait.png/revision/latest?cb=20200609201058"
-      },
-      "tag2": {
-        "id": "t0342",
-        "name": "jintsuu_(kancolle)",
-        "proper_name": "Jintsuu",
-        "category": "character",
-        "encrypted_count": "fFduYg==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://yksk.kancollewiki.net/w/images/b/b0/Jintsu_kai2.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0100",
-        "name": "katyusha_(girls_und_panzer)",
-        "proper_name": "Katyusha",
-        "category": "character",
-        "encrypted_count": "fVZkaw==",
-        "copyright": "Girls und Panzer",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/gup/images/c/ce/Katyusha.png/revision/latest?cb=20170123061132"
-      },
-      "tag2": {
-        "id": "t0070",
-        "name": "koshimizu_sachiko",
-        "proper_name": "Koshimizu Sachiko",
-        "category": "character",
-        "encrypted_count": "fVdvaw==",
-        "copyright": "The Idolmaster",
-        "material": "Video Game",
-        "image_reference": "https://project-imas.wiki/images/d/d0/Sachiko_SS.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0505",
-        "name": "cu_chulainn_(fate)",
-        "proper_name": "Cu Chulainn",
-        "category": "character",
-        "encrypted_count": "eFVmYg==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fate/images/a/ad/4a274112aa34354a36f3ca23bd4d7f51.jpg/revision/latest?cb=20170425162718&path-prefix=pl"
-      },
-      "tag2": {
-        "id": "t0032",
-        "name": "flandre_scarlet",
-        "proper_name": "Flandre Scarlet",
-        "category": "character",
-        "encrypted_count": "e1djaEM=",
+        "encrypted_count": "fFdubw==",
         "copyright": "Touhou Project",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fcs-vs-battle/images/e/ef/Flandre_Scarlet_Vector.png/revision/latest/scale-to-width-down/370?cb=20200521120624"
+        "image_reference": "https://en.touhouwiki.net/images/0/0c/Th09Lyrica.png"
+      },
+      "tag2": {
+        "id": "t0463",
+        "name": "aubrey_(faraway)_(omori)",
+        "proper_name": "Aubrey",
+        "category": "character",
+        "encrypted_count": "fFZubA==",
+        "copyright": "Omori",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/omori/images/8/88/DW_Aubrey_Fullbody_Profile.png/revision/latest?cb=20221031041200"
       }
     },
     {
       "tag1": {
-        "id": "t0857",
-        "name": "mahjong_soul",
-        "proper_name": "Mahjong Soul",
-        "category": "copyright",
-        "encrypted_count": "fVFnaQ==",
-        "copyright": "Mahjong Soul",
+        "id": "t0132",
+        "name": "jeanne_d'arc_alter_(avenger)_(fate)",
+        "proper_name": "Jeanne D'Arc Alter (Avenger)",
+        "category": "character",
+        "encrypted_count": "eVVhaA==",
+        "copyright": "Fate Series",
         "material": "Video Game",
-        "image_reference": "https://riichi.wiki/images/Mahjsoullogo.png"
+        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/7/78/AvengerJeanneAlterStage1nb.png/revision/latest?cb=20211001014408&path-prefix=vi"
       },
       "tag2": {
-        "id": "t0441",
-        "name": "monokuma",
-        "proper_name": "Monokuma",
+        "id": "t0727",
+        "name": "shoujo_kageki_revue_starlight",
+        "proper_name": "Shoujo Kageki Revue Starlight",
+        "category": "copyright",
+        "encrypted_count": "elxhbg==",
+        "copyright": "Shoujo Kageki Revue Starlight",
+        "material": "Anime",
+        "image_reference": "https://tl.vhv.rs/dpng/s/583-5832892_shoujo-kageki-revue-starlight-logo-hd-png-download.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0448",
+        "name": "tippy_(gochiusa)",
+        "proper_name": "Tippy",
         "category": "character",
-        "encrypted_count": "fFNubQ==",
-        "copyright": "Danganronpa",
+        "encrypted_count": "fFFmaQ==",
+        "copyright": "Gochuumon wa Usagi Desu ka?",
+        "material": "Anime",
+        "image_reference": "https://static.zerochan.net/Gochuumon.wa.Usagi.Desu.ka.1024.2048654.webp"
+      },
+      "tag2": {
+        "id": "t0305",
+        "name": "twin_turbo_(umamusume)",
+        "proper_name": "Twin Turbo",
+        "category": "character",
+        "encrypted_count": "fFBjaA==",
+        "copyright": "Uma Musume: Pretty Derby",
         "material": "Video Game",
-        "image_reference": "https://vignette.wikia.nocookie.net/danganronpa/images/9/99/Danganronpa_V3_Monokuma_Sprite_(Standing)_(6).png/revision/latest?cb=20180430003830"
+        "image_reference": "https://static.wikia.nocookie.net/umamusume/images/4/46/Twin_Turbo_%28Race%29.png/revision/latest?cb=20240728220739"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0361",
+        "name": "miyafuji_yoshika",
+        "proper_name": "Miyafuji Yoshika",
+        "category": "character",
+        "encrypted_count": "fVVhag==",
+        "copyright": "Strike Witches",
+        "material": "Anime",
+        "image_reference": "https://static.zerochan.net/Miyafuji.Yoshika.full.1053900.jpg"
+      },
+      "tag2": {
+        "id": "t0915",
+        "name": "junko_(touhou)",
+        "proper_name": "Junko",
+        "category": "character",
+        "encrypted_count": "e1Fgag==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/fcs-vs-battle/images/a/a9/Touhou_Project_Junko_Vector.png/revision/latest/scale-to-width-down/1200?cb=20180601120243"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0948",
+        "name": "eula_(genshin_impact)",
+        "proper_name": "Eula",
+        "category": "character",
+        "encrypted_count": "eFNkaw==",
+        "copyright": "Genshin Impact",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/gensin-impact/images/3/3a/Eula_Character_Card.png/revision/latest?cb=20230302031310"
+      },
+      "tag2": {
+        "id": "t0097",
+        "name": "kikyou_(blue_archive)",
+        "proper_name": "Kikyou",
+        "category": "character",
+        "encrypted_count": "fVRubg==",
+        "copyright": "Blue Archive",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/blue-archive/images/8/84/Kikyou_Portrait.png/revision/latest?cb=20231122112635"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0693",
+        "name": "kemono_friends_v_project",
+        "proper_name": "Kemono Friends V Project",
+        "category": "copyright",
+        "encrypted_count": "dlJgYw==",
+        "copyright": "Kemono Friends",
+        "material": "Video Game",
+        "image_reference": "https://www.japari-library.com/images/d/d4/Logo.jpg"
+      },
+      "tag2": {
+        "id": "t0824",
+        "name": "hellaverse",
+        "proper_name": "Hellaverse",
+        "category": "copyright",
+        "encrypted_count": "elVlbg==",
+        "copyright": "Hellaverse",
+        "image_reference": "https://d1m9vqlvl3fy94.cloudfront.net/project/attachment/287217/947776hellaverselogo.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0028",
+        "name": "precure",
+        "proper_name": "Precure",
+        "category": "copyright",
+        "encrypted_count": "eFNhbEM=",
+        "copyright": "Precure",
+        "material": "Anime",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/5/5c/PrettyCureS1.jpg"
+      },
+      "tag2": {
+        "id": "t0064",
+        "name": "nessa_(pokemon)",
+        "proper_name": "Nessa",
+        "category": "character",
+        "encrypted_count": "e1VmaQ==",
+        "copyright": "Pokemon",
+        "material": "Video Game",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/Pokemon-Nessa.png/220px-Pokemon-Nessa.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0931",
+        "name": "dungeon_ni_deai_wo_motomeru_no_wa_machigatteiru_darou_ka",
+        "proper_name": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+        "category": "copyright",
+        "encrypted_count": "dldvYg==",
+        "copyright": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+        "material": "Light Novel",
+        "image_reference": "https://images.justwatch.com/poster/162530069/s718/season-2.jpg"
+      },
+      "tag2": {
+        "id": "t0706",
+        "name": "nitroplus",
+        "proper_name": "Nitroplus",
+        "category": "copyright",
+        "encrypted_count": "d1FlbQ==",
+        "copyright": "Nitroplus",
+        "material": "Video Game",
+        "image_reference": "https://www.gematsu.com/wp-content/uploads/2021/09/Company-Logo_Nitroplus-1920x1088.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0449",
+        "name": "azki_(hololive)",
+        "proper_name": "AZKi",
+        "category": "character",
+        "encrypted_count": "fFJnYg==",
+        "copyright": "Hololive",
+        "material": "Virtual Youtubers",
+        "image_reference": "https://static.wikitide.net/hololivewiki/thumb/9/99/AZKi_-_Portrait_02-2-2.png/580px-AZKi_-_Portrait_02-2-2.png"
+      },
+      "tag2": {
+        "id": "t0413",
+        "name": "makinami_mari_illustrious",
+        "proper_name": "Makinami Mari Illustrious",
+        "category": "character",
+        "encrypted_count": "fVFibA==",
+        "copyright": "Neon Genesis Evangelion",
+        "material": "Anime",
+        "image_reference": "https://static.zerochan.net/Makinami.Mari.Illustrious.full.2292748.png"
       }
     }
   ]
