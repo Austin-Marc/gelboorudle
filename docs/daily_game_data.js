@@ -1,226 +1,230 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-13T18:40:52.904203+00:00
-// Date: 2026-12-13
+// Generated on: 2026-12-14T20:13:59.114769+00:00
+// Date: 2026-12-14
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0116",
-        "name": "shadowverse",
-        "proper_name": "Shadowverse",
-        "category": "copyright",
-        "encrypted_count": "fVFmag==",
-        "copyright": "Shadowverse",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/shadowverse/images/f/f9/Top_key_logo.png/revision/latest?cb=20161011045849"
-      },
-      "tag2": {
-        "id": "t0911",
-        "name": "morrigan_aensland",
-        "proper_name": "Morrigan Aensland",
+        "id": "t0285",
+        "name": "shiratsuyu_(kancolle)",
+        "proper_name": "Shiratsuyu",
         "category": "character",
-        "encrypted_count": "f1RnbEU=",
-        "copyright": "Darkstalkers",
-        "material": "Video Game",
-        "image_reference": "https://static.tvtropes.org/pmwiki/pub/images/morrigan_90.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0939",
-        "name": "shenhe_(genshin_impact)",
-        "proper_name": "Shenhe",
-        "category": "character",
-        "encrypted_count": "eFBvaw==",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://genshinimpact.wiki.fextralife.com/file/Genshin-Impact/shenhe-character-portrait-genshin-impact-wiki-guide-200px.png"
-      },
-      "tag2": {
-        "id": "t0765",
-        "name": "tachibana_arisu",
-        "proper_name": "Tachibana Arisu",
-        "category": "character",
-        "encrypted_count": "e1RibQ==",
-        "copyright": "D4DJ",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/idolmaster/images/1/17/Arisu_Tachibana.jpg/revision/latest?cb=20241231030351&path-prefix=es"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0425",
-        "name": "persona_3_portable",
-        "proper_name": "Persona 3 Portable",
-        "category": "copyright",
-        "encrypted_count": "fFJkaQ==",
-        "copyright": "Persona",
-        "material": "Video Game",
-        "image_reference": "https://megatenwiki.com/images/0/02/P3P_Logo.png"
-      },
-      "tag2": {
-        "id": "t0555",
-        "name": "yamada_ryo",
-        "proper_name": "Yamada Ryo",
-        "category": "character",
-        "encrypted_count": "e1duaQ==",
-        "image_reference": "https://static.wikia.nocookie.net/bocchi-the-rock/images/0/01/Capitulo_1.png/revision/latest/scale-to-width-down/1200?cb=20250314235409&path-prefix=es"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0588",
-        "name": "sendai_(kancolle)",
-        "proper_name": "Sendai",
-        "category": "character",
-        "encrypted_count": "elxnaQ==",
+        "encrypted_count": "fFFubQ==",
         "copyright": "Kantai Collection",
         "material": "Video Game",
-        "image_reference": "https://ami.animecharactersdatabase.com/uploads/chars/11498-20131651.png"
+        "image_reference": "https://s1.zerochan.net/Shiratsuyu.(Kantai.Collection).600.4352729.jpg"
       },
       "tag2": {
-        "id": "t0218",
-        "name": "mizi_(alien_stage)",
-        "proper_name": "Mizi",
+        "id": "t0348",
+        "name": "ranma-chan",
+        "proper_name": "Ranma-chan",
         "category": "character",
-        "encrypted_count": "fFJuYg==",
-        "copyright": "Alien Stage",
-        "image_reference": "https://vroid-hub.pximg.net/c/frame/assets%252Fogp%252Fcharacter_model_v1.png/c/model/images%252Fportrait_images%252F2494839%252F8374239706450583027.png/images/full_body_images/2494839/5127483077383492138.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0032",
-        "name": "flandre_scarlet",
-        "proper_name": "Flandre Scarlet",
-        "category": "character",
-        "encrypted_count": "e1djaEM=",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fcs-vs-battle/images/e/ef/Flandre_Scarlet_Vector.png/revision/latest/scale-to-width-down/370?cb=20200521120624"
-      },
-      "tag2": {
-        "id": "t0388",
-        "name": "kunikida_hanamaru",
-        "proper_name": "Kunikida Hanamaru",
-        "category": "character",
-        "encrypted_count": "elFibg==",
-        "copyright": "Love Live! Sunshine!!",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/love-live/images/c/c1/Sunshine%21%21_infobox_-_Kunikida_Hanamaru.png/revision/latest?cb=20170402074009"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0480",
-        "name": "soga_no_tojiko",
-        "proper_name": "Soga no Tojiko",
-        "category": "character",
-        "encrypted_count": "e1dlYg==",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/touhou/images/0/07/Th13Tojiko.png/revision/latest?cb=20110813200351"
-      },
-      "tag2": {
-        "id": "t0615",
-        "name": "touqi_guaitan",
-        "proper_name": "Touqi Guaitan",
-        "category": "copyright",
-        "encrypted_count": "e1ZkbQ==",
-        "copyright": "Touqi Guaitan",
-        "image_reference": "https://static.wikia.nocookie.net/touqi-guaitan/images/e/e6/Site-logo.png/revision/latest?cb=20241228194321"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0404",
-        "name": "higashiyama_kobeni",
-        "proper_name": "Higashiyama Kobeni",
-        "category": "character",
-        "encrypted_count": "fVZlbQ==",
-        "copyright": "Chainsaw Man",
+        "encrypted_count": "eVVkaQ==",
+        "copyright": "Ranma \u00bd",
         "material": "Manga",
-        "image_reference": "https://static.wikia.nocookie.net/chainsaw-man/images/b/bf/Kobeni_anime_design.png/revision/latest?cb=20220919121148"
+        "image_reference": "https://static.wikia.nocookie.net/ranma/images/d/dd/Saotome_Ranma_%E2%99%80_%28Anime_2024%29.png/revision/latest?cb=20240718055725"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0353",
+        "name": "merlin_prismriver",
+        "proper_name": "Merlin Prismriver",
+        "category": "character",
+        "encrypted_count": "fFFkaw==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://pm1.aminoapps.com/6373/c4ea5075242be120a6e74045d9f3259bca213a98_hq.jpg"
       },
       "tag2": {
-        "id": "t0288",
-        "name": "mogami_(kancolle)",
-        "proper_name": "Mogami",
+        "id": "t0732",
+        "name": "made_in_abyss",
+        "proper_name": "Made in Abyss",
+        "category": "copyright",
+        "encrypted_count": "eFVlaQ==",
+        "copyright": "Made in Abyss",
+        "material": "Anime",
+        "image_reference": "https://vignette.wikia.nocookie.net/madeinabyss/images/c/c4/Made-In-Abyss-Logo.png/revision/latest?cb=20170708222105"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0633",
+        "name": "love_live!_school_idol_festival",
+        "proper_name": "Love Live! School Idol Festival",
+        "category": "copyright",
+        "encrypted_count": "fVZuakg=",
+        "copyright": "Love Live!",
+        "material": "Video Game",
+        "image_reference": "https://www.kindpng.com/picc/m/102-1023896_love-live-school-idol-festival-logo-hd-png.png"
+      },
+      "tag2": {
+        "id": "t0511",
+        "name": "gundam_seed",
+        "proper_name": "Gundam Seed",
+        "category": "copyright",
+        "encrypted_count": "dlVkbw==",
+        "copyright": "Mobile Suit Gundam",
+        "material": "Anime",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/c/cd/Seedfirstdvd.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0604",
+        "name": "okita_souji_(koha-ace)",
+        "proper_name": "Okita Souji",
         "category": "character",
-        "encrypted_count": "fFFjbg==",
+        "encrypted_count": "e1NgbA==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://i.pinimg.com/originals/be/5c/4d/be5c4d182c79b9fa602ffa6537784489.png"
+      },
+      "tag2": {
+        "id": "t0257",
+        "name": "senjougahara_hitagi",
+        "proper_name": "Senjougahara Hitagi",
+        "category": "character",
+        "encrypted_count": "fVZuaQ==",
+        "copyright": "Monogatari Series",
+        "material": "Anime",
+        "image_reference": "https://1.bp.blogspot.com/-Su1PAdKQzao/WHHpgH_v2QI/AAAAAAAABMg/wvAO-6iJMp0n84RNYlC1aye6wSBeH9vuwCEw/s1600/Hitagi_bake_designs.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0621",
+        "name": "caesar_anthonio_zeppeli",
+        "proper_name": "Caesar Anthonio Zeppeli",
+        "category": "character",
+        "encrypted_count": "elxmaw==",
+        "copyright": "JoJo's Bizarre Adventure",
+        "material": "Manga",
+        "image_reference": "https://static.jojowiki.com/images/thumb/2/23/latest/20200616234147/Caesar_Infobox_Anime.png/540px-Caesar_Infobox_Anime.png"
+      },
+      "tag2": {
+        "id": "t0924",
+        "name": "sekibanki",
+        "proper_name": "Sekibanki",
+        "category": "character",
+        "encrypted_count": "e1VnaQ==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://pm1.narvii.com/6311/c6cb10792666b2ecfe7dd4dd89af05525c231005_hq.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0660",
+        "name": "sonic_the_hedgehog",
+        "proper_name": "Sonic the Hedgehog",
+        "category": "character",
+        "encrypted_count": "eFFvbw==",
+        "copyright": "Sonic the Hedgehog",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/sonicthehedgehog/images/6/68/Sonic_profil_Sonic-X-Shadow-Generations.png/revision/latest?cb=20240817165317&path-prefix=fr"
+      },
+      "tag2": {
+        "id": "t0733",
+        "name": "takagaki_kaede",
+        "proper_name": "Takagaki Kaede",
+        "category": "character",
+        "encrypted_count": "elJmaA==",
+        "copyright": "The Idolmaster",
+        "material": "Video Game",
+        "image_reference": "https://project-imas.wiki/images/thumb/f/f6/Cinderella_master_004_cover.jpg/1200px-Cinderella_master_004_cover.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0358",
+        "name": "theresa_apocalypse",
+        "proper_name": "Theresa Apocalypse",
+        "category": "character",
+        "encrypted_count": "fFNlbg==",
+        "copyright": "Honkai Impact 3rd",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/honkai-impact-3rd-fr/images/e/ec/Hi3rd-Theresa_001.png/revision/latest?cb=20210123100514&path-prefix=fr"
+      },
+      "tag2": {
+        "id": "t0180",
+        "name": "tokitsukaze_(kancolle)",
+        "proper_name": "Tokitsukaze",
+        "category": "character",
+        "encrypted_count": "fFxgaQ==",
         "copyright": "Kantai Collection",
         "material": "Video Game",
-        "image_reference": "https://yksk.kancollewiki.net/w/images/5/5b/Ship_Card_Mogami_Kai_Ni.png"
+        "image_reference": "https://static.zerochan.net/Tokitsukaze.(Kantai.Collection).full.2191858.png"
       }
     },
     {
       "tag1": {
-        "id": "t0592",
-        "name": "toki_(bunny)_(blue_archive)",
-        "proper_name": "Toki (Bunny)",
+        "id": "t0129",
+        "name": "i-58_(kancolle)",
+        "proper_name": "I-58",
         "category": "character",
-        "encrypted_count": "e1dmbg==",
-        "copyright": "Blue Archive",
+        "encrypted_count": "fF1gaw==",
+        "copyright": "Kantai Collection",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/blue-archive/images/f/f6/Toki_Bunny_Girl_Portrait.png/revision/latest?cb=20230426103415"
+        "image_reference": "https://yksk.kancollewiki.net/w/images/thumb/9/96/Ship_Card_I-58.png/218px-Ship_Card_I-58.png"
       },
       "tag2": {
-        "id": "t0068",
-        "name": "shimada_arisu",
-        "proper_name": "Shimada Arisu",
-        "category": "character",
-        "encrypted_count": "fVBubQ==",
-        "copyright": "Girls Und Panzer",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/charactah-account/images/a/a6/Arisu_Shimada_Render_01.png/revision/latest/scale-to-width-down/206?cb=20240316075811"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0619",
-        "name": "saori_(blue_archive)",
-        "proper_name": "Saori",
-        "category": "character",
-        "encrypted_count": "e1VkbA==",
-        "copyright": "Blue Archive",
-        "material": "Video Game",
-        "image_reference": "https://images.dotgg.gg/bluearchive/characters/portrait/10048.webp"
-      },
-      "tag2": {
-        "id": "t0222",
-        "name": "mostima_(arknights)",
-        "proper_name": "Mostima",
-        "category": "character",
-        "encrypted_count": "fF1vYw==",
-        "copyright": "Arknights",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/mrfz/images/3/31/Mostima.png/revision/latest?cb=20200520090244"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0591",
-        "name": "belle_(zenless_zone_zero)",
-        "proper_name": "Belle",
-        "category": "character",
-        "encrypted_count": "elNlbg==",
-        "copyright": "Zenless Zone Zero",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/6e/Agent_Belle_Portrait.png/revision/latest?cb=20240707002545"
-      },
-      "tag2": {
-        "id": "t0751",
-        "name": "pokemon_(classic_anime)",
-        "proper_name": "Pok\u00e9mon (Classic Anime)",
+        "id": "t0872",
+        "name": "fate/samurai_remnant",
+        "proper_name": "Fate/Samurai Remnant",
         "category": "copyright",
-        "encrypted_count": "d1NuaA==",
-        "copyright": "Pok\u00e9mon",
+        "encrypted_count": "fFdhbQ==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://cdn.wikimg.net/en/strategywiki/images/7/7e/Fate_Samurai_Remnant_logo.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0199",
+        "name": "yuki_setsuna",
+        "proper_name": "Yuki Setsuna",
+        "category": "character",
+        "encrypted_count": "e1dmaQ==",
+        "copyright": "Love Live! Series",
         "material": "Anime",
-        "image_reference": "https://i.redd.it/m5jdk1ymvre31.png"
+        "image_reference": "https://static.wikia.nocookie.net/love-live/images/a/ab/PDP_Profile_Image_-_Setsuna_Yuki.png/revision/latest?cb=20181005192611"
+      },
+      "tag2": {
+        "id": "t0653",
+        "name": "bakugou_katsuki",
+        "proper_name": "Bakugou Katsuki",
+        "category": "character",
+        "encrypted_count": "eFxjbw==",
+        "copyright": "My Hero Academia",
+        "material": "Anime",
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/0/02/BakugoMHAVol13.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0782",
+        "name": "medusa_(rider)_(fate)",
+        "proper_name": "Medusa (Rider)",
+        "category": "character",
+        "encrypted_count": "e1BiYw==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://vignette.wikia.nocookie.net/vsbattles/images/d/dc/Fate_Grand_Order_Rider_Medusa.png/revision/latest?cb=20180103064846"
+      },
+      "tag2": {
+        "id": "t0736",
+        "name": "sagisawa_fumika",
+        "proper_name": "Sagisawa Fumika",
+        "category": "character",
+        "encrypted_count": "elFhbw==",
+        "copyright": "The Idolmaster",
+        "material": "Video Game",
+        "image_reference": "https://project-imas.wiki/images/thumb/1/1d/Cinderella_master_031_cover.jpg/1200px-Cinderella_master_031_cover.jpg"
       }
     }
   ]
