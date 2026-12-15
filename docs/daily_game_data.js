@@ -1,198 +1,108 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-14T20:13:59.114769+00:00
-// Date: 2026-12-14
+// Generated on: 2026-12-15T23:56:52.716624+00:00
+// Date: 2026-12-15
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0285",
-        "name": "shiratsuyu_(kancolle)",
-        "proper_name": "Shiratsuyu",
+        "id": "t0789",
+        "name": "tatsumaki",
+        "proper_name": "Tatsumaki",
         "category": "character",
-        "encrypted_count": "fFFubQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://s1.zerochan.net/Shiratsuyu.(Kantai.Collection).600.4352729.jpg"
-      },
-      "tag2": {
-        "id": "t0348",
-        "name": "ranma-chan",
-        "proper_name": "Ranma-chan",
-        "category": "character",
-        "encrypted_count": "eVVkaQ==",
-        "copyright": "Ranma \u00bd",
-        "material": "Manga",
-        "image_reference": "https://static.wikia.nocookie.net/ranma/images/d/dd/Saotome_Ranma_%E2%99%80_%28Anime_2024%29.png/revision/latest?cb=20240718055725"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0353",
-        "name": "merlin_prismriver",
-        "proper_name": "Merlin Prismriver",
-        "category": "character",
-        "encrypted_count": "fFFkaw==",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://pm1.aminoapps.com/6373/c4ea5075242be120a6e74045d9f3259bca213a98_hq.jpg"
-      },
-      "tag2": {
-        "id": "t0732",
-        "name": "made_in_abyss",
-        "proper_name": "Made in Abyss",
-        "category": "copyright",
-        "encrypted_count": "eFVlaQ==",
-        "copyright": "Made in Abyss",
+        "encrypted_count": "eVJgag==",
+        "copyright": "One Punch Man",
         "material": "Anime",
-        "image_reference": "https://vignette.wikia.nocookie.net/madeinabyss/images/c/c4/Made-In-Abyss-Logo.png/revision/latest?cb=20170708222105"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0633",
-        "name": "love_live!_school_idol_festival",
-        "proper_name": "Love Live! School Idol Festival",
-        "category": "copyright",
-        "encrypted_count": "fVZuakg=",
-        "copyright": "Love Live!",
-        "material": "Video Game",
-        "image_reference": "https://www.kindpng.com/picc/m/102-1023896_love-live-school-idol-festival-logo-hd-png.png"
+        "image_reference": "https://vignette.wikia.nocookie.net/onepunchman/images/d/d2/Tatsumaki_Manga.png/revision/latest?cb=20190907232753"
       },
       "tag2": {
-        "id": "t0511",
-        "name": "gundam_seed",
-        "proper_name": "Gundam Seed",
-        "category": "copyright",
-        "encrypted_count": "dlVkbw==",
-        "copyright": "Mobile Suit Gundam",
-        "material": "Anime",
-        "image_reference": "https://upload.wikimedia.org/wikipedia/en/c/cd/Seedfirstdvd.jpg"
+        "id": "t0412",
+        "name": "neuvillette_(genshin_impact)",
+        "proper_name": "Neuvillette",
+        "category": "character",
+        "encrypted_count": "fFBnYg==",
+        "copyright": "Genshin Impact",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/genshinimpact/images/a/ad/Neuvillette_carte.png/revision/latest?cb=20231105142328&path-prefix=fr"
       }
     },
     {
       "tag1": {
-        "id": "t0604",
-        "name": "okita_souji_(koha-ace)",
-        "proper_name": "Okita Souji",
+        "id": "t0640",
+        "name": "akiyama_yukari",
+        "proper_name": "Akiyama Yukari",
         "category": "character",
-        "encrypted_count": "e1NgbA==",
+        "encrypted_count": "e1RkYw==",
+        "image_reference": "https://vignette.wikia.nocookie.net/gup/images/9/94/Yukariofficial.png/revision/latest?cb=20170124073104"
+      },
+      "tag2": {
+        "id": "t0498",
+        "name": "dead_or_alive",
+        "proper_name": "Dead or Alive",
+        "category": "copyright",
+        "encrypted_count": "fFVib0A=",
+        "copyright": "Dead or Alive",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/deadoralive/images/c/c9/Logo.png/revision/latest?cb=20080525033719"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0512",
+        "name": "archer_(fate)",
+        "proper_name": "Archer",
+        "category": "character",
+        "encrypted_count": "eFRjaQ==",
         "copyright": "Fate Series",
         "material": "Video Game",
-        "image_reference": "https://i.pinimg.com/originals/be/5c/4d/be5c4d182c79b9fa602ffa6537784489.png"
+        "image_reference": "https://i.pinimg.com/originals/e8/20/5c/e8205ca482a287c18acad24d1da3d9d8.png"
       },
       "tag2": {
-        "id": "t0257",
-        "name": "senjougahara_hitagi",
-        "proper_name": "Senjougahara Hitagi",
+        "id": "t0267",
+        "name": "akizuki_ritsuko",
+        "proper_name": "Akizuki Ritsuko",
         "category": "character",
-        "encrypted_count": "fVZuaQ==",
-        "copyright": "Monogatari Series",
-        "material": "Anime",
-        "image_reference": "https://1.bp.blogspot.com/-Su1PAdKQzao/WHHpgH_v2QI/AAAAAAAABMg/wvAO-6iJMp0n84RNYlC1aye6wSBeH9vuwCEw/s1600/Hitagi_bake_designs.jpg"
+        "encrypted_count": "fVVvYg==",
+        "copyright": "The iDOLM@STER",
+        "material": "Video Game",
+        "image_reference": "https://project-imas.wiki/images/c/c1/MASTER_ARTIST_4_09.png"
       }
     },
     {
       "tag1": {
-        "id": "t0621",
-        "name": "caesar_anthonio_zeppeli",
-        "proper_name": "Caesar Anthonio Zeppeli",
+        "id": "t0717",
+        "name": "prinz_eugen_(azur_lane)",
+        "proper_name": "Prinz Eugen",
         "category": "character",
-        "encrypted_count": "elxmaw==",
-        "copyright": "JoJo's Bizarre Adventure",
-        "material": "Manga",
-        "image_reference": "https://static.jojowiki.com/images/thumb/2/23/latest/20200616234147/Caesar_Infobox_Anime.png/540px-Caesar_Infobox_Anime.png"
+        "encrypted_count": "elNnag==",
+        "copyright": "Azur Lane",
+        "material": "Video Game",
+        "image_reference": "https://azurlane.netojuu.com/images/thumb/d/d8/Prinz_EugenCN.png/1320px-Prinz_EugenCN.png"
       },
       "tag2": {
-        "id": "t0924",
-        "name": "sekibanki",
-        "proper_name": "Sekibanki",
+        "id": "t0961",
+        "name": "ako_(blue_archive)",
+        "proper_name": "Ako",
         "category": "character",
-        "encrypted_count": "e1VnaQ==",
-        "copyright": "Touhou Project",
+        "encrypted_count": "e1xuaA==",
+        "copyright": "Blue Archive",
         "material": "Video Game",
-        "image_reference": "https://pm1.narvii.com/6311/c6cb10792666b2ecfe7dd4dd89af05525c231005_hq.jpg"
+        "image_reference": "https://images.dotgg.gg/bluearchive/characters/portrait_ako.webp"
       }
     },
     {
       "tag1": {
-        "id": "t0660",
-        "name": "sonic_the_hedgehog",
-        "proper_name": "Sonic the Hedgehog",
-        "category": "character",
-        "encrypted_count": "eFFvbw==",
-        "copyright": "Sonic the Hedgehog",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/sonicthehedgehog/images/6/68/Sonic_profil_Sonic-X-Shadow-Generations.png/revision/latest?cb=20240817165317&path-prefix=fr"
-      },
-      "tag2": {
-        "id": "t0733",
-        "name": "takagaki_kaede",
-        "proper_name": "Takagaki Kaede",
-        "category": "character",
-        "encrypted_count": "elJmaA==",
-        "copyright": "The Idolmaster",
-        "material": "Video Game",
-        "image_reference": "https://project-imas.wiki/images/thumb/f/f6/Cinderella_master_004_cover.jpg/1200px-Cinderella_master_004_cover.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0358",
-        "name": "theresa_apocalypse",
-        "proper_name": "Theresa Apocalypse",
-        "category": "character",
-        "encrypted_count": "fFNlbg==",
-        "copyright": "Honkai Impact 3rd",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/honkai-impact-3rd-fr/images/e/ec/Hi3rd-Theresa_001.png/revision/latest?cb=20210123100514&path-prefix=fr"
-      },
-      "tag2": {
-        "id": "t0180",
-        "name": "tokitsukaze_(kancolle)",
-        "proper_name": "Tokitsukaze",
-        "category": "character",
-        "encrypted_count": "fFxgaQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Tokitsukaze.(Kantai.Collection).full.2191858.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0129",
-        "name": "i-58_(kancolle)",
-        "proper_name": "I-58",
-        "category": "character",
-        "encrypted_count": "fF1gaw==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://yksk.kancollewiki.net/w/images/thumb/9/96/Ship_Card_I-58.png/218px-Ship_Card_I-58.png"
-      },
-      "tag2": {
-        "id": "t0872",
-        "name": "fate/samurai_remnant",
-        "proper_name": "Fate/Samurai Remnant",
+        "id": "t0580",
+        "name": "date_a_live",
+        "proper_name": "Date A Live",
         "category": "copyright",
-        "encrypted_count": "fFdhbQ==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://cdn.wikimg.net/en/strategywiki/images/7/7e/Fate_Samurai_Remnant_logo.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0199",
-        "name": "yuki_setsuna",
-        "proper_name": "Yuki Setsuna",
-        "category": "character",
-        "encrypted_count": "e1dmaQ==",
-        "copyright": "Love Live! Series",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/love-live/images/a/ab/PDP_Profile_Image_-_Setsuna_Yuki.png/revision/latest?cb=20181005192611"
+        "encrypted_count": "eFNvaQ==",
+        "copyright": "Date A Live",
+        "material": "Light Novel",
+        "image_reference": "https://vignette4.wikia.nocookie.net/cartoon-anime/images/3/39/Date_A_Live_logo.png/revision/latest?cb=20160321171838&path-prefix=fr"
       },
       "tag2": {
         "id": "t0653",
@@ -207,24 +117,110 @@ const DAILY_GAME_DATA = {
     },
     {
       "tag1": {
-        "id": "t0782",
-        "name": "medusa_(rider)_(fate)",
-        "proper_name": "Medusa (Rider)",
+        "id": "t0619",
+        "name": "saori_(blue_archive)",
+        "proper_name": "Saori",
         "category": "character",
-        "encrypted_count": "e1BiYw==",
-        "copyright": "Fate Series",
+        "encrypted_count": "e1VkbA==",
+        "copyright": "Blue Archive",
         "material": "Video Game",
-        "image_reference": "https://vignette.wikia.nocookie.net/vsbattles/images/d/dc/Fate_Grand_Order_Rider_Medusa.png/revision/latest?cb=20180103064846"
+        "image_reference": "https://images.dotgg.gg/bluearchive/characters/portrait/10048.webp"
       },
       "tag2": {
-        "id": "t0736",
-        "name": "sagisawa_fumika",
-        "proper_name": "Sagisawa Fumika",
+        "id": "t0560",
+        "name": "kisaragi_chihaya",
+        "proper_name": "Kisaragi Chihaya",
         "category": "character",
-        "encrypted_count": "elFhbw==",
+        "encrypted_count": "e1xjbw==",
         "copyright": "The Idolmaster",
         "material": "Video Game",
-        "image_reference": "https://project-imas.wiki/images/thumb/1/1d/Cinderella_master_031_cover.jpg/1200px-Cinderella_master_031_cover.jpg"
+        "image_reference": "https://static.wikia.nocookie.net/idolmaster/images/1/11/Chihaya_Kisaragi_2nd_Vision_Normal.png/revision/latest?cb=20180806222028"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0770",
+        "name": "idolmaster_side-m",
+        "proper_name": "The Idolmaster SideM",
+        "category": "copyright",
+        "encrypted_count": "elNuaw==",
+        "copyright": "The Idolmaster",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/imas-sidem/images/d/d9/SideM_logo.png/revision/latest?cb=20180618033749"
+      },
+      "tag2": {
+        "id": "t0634",
+        "name": "koha-ace",
+        "proper_name": "Koha-Ace",
+        "category": "copyright",
+        "encrypted_count": "elNjag==",
+        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/5/56/Fate_GUDAGUDA_Order_Logo.png/revision/latest?cb=20220611195909"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0439",
+        "name": "cheval_grand_(umamusume)",
+        "proper_name": "Cheval Grand",
+        "category": "character",
+        "encrypted_count": "fFZnaQ==",
+        "copyright": "Umamusume",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/umamusume/images/6/64/Cheval_Grand_%28Race%29.png/revision/latest?cb=20240728193832"
+      },
+      "tag2": {
+        "id": "t0337",
+        "name": "kaenbyou_rin_(cat)",
+        "proper_name": "Kaenbyou Rin",
+        "category": "character",
+        "encrypted_count": "fFBlYg==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/touhou/images/b/b2/RinSubAni.png/revision/latest/thumbnail/width/360/height/450?cb=20091025143107"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0584",
+        "name": "futatsuiwa_mamizou",
+        "proper_name": "Futatsuiwa Mamizou",
+        "category": "character",
+        "encrypted_count": "eldgag==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/touhou/images/f/f3/Th13.5Mamizou.png/revision/latest?cb=20130607232748&path-prefix=pt"
+      },
+      "tag2": {
+        "id": "t0830",
+        "name": "naganami_(kancolle)",
+        "proper_name": "Naganami",
+        "category": "character",
+        "encrypted_count": "fVZgYg==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.zerochan.net/Naganami.(Kantai.Collection).full.2266442.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0165",
+        "name": "z1_leberecht_maass_(kancolle)",
+        "proper_name": "Z1 Leberecht Maass",
+        "category": "character",
+        "encrypted_count": "fVRhbA==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.zerochan.net/Z1.Leberecht.Maass.(Kantai.Collection).full.1689627.jpg"
+      },
+      "tag2": {
+        "id": "t0873",
+        "name": "rabbit_hole_(vocaloid)",
+        "proper_name": "Rabbit Hole",
+        "category": "copyright",
+        "encrypted_count": "fFFmYw==",
+        "copyright": "Vocaloid",
+        "material": "Music Software",
+        "image_reference": "https://rabbithole.wiki.gg/images/e/e6/Site-logo.png"
       }
     }
   ]
