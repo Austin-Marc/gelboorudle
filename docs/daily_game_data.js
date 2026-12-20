@@ -1,228 +1,228 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-19T09:45:39.930744+00:00
-// Date: 2026-12-19
+// Generated on: 2026-12-20T09:50:03.563035+00:00
+// Date: 2026-12-20
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0249",
-        "name": "asakura_toru",
-        "proper_name": "Asakura Toru",
+        "id": "t0260",
+        "name": "nian_(arknights)",
+        "proper_name": "Nian",
         "category": "character",
-        "encrypted_count": "fVRjYw==",
-        "image_reference": "https://image.shinycolors.wiki/thumb/2/2d/ToruProfile.png/400px-ToruProfile.png"
+        "encrypted_count": "fFxgbQ==",
+        "copyright": "Arknights",
+        "material": "Video Game",
+        "image_reference": "https://arknights.wiki.gg/images/Nian.png?c8bb3f"
       },
       "tag2": {
-        "id": "t0931",
-        "name": "dungeon_ni_deai_wo_motomeru_no_wa_machigatteiru_darou_ka",
-        "proper_name": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+        "id": "t0782",
+        "name": "medusa_(rider)_(fate)",
+        "proper_name": "Medusa (Rider)",
+        "category": "character",
+        "encrypted_count": "e1BiYw==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://vignette.wikia.nocookie.net/vsbattles/images/d/dc/Fate_Grand_Order_Rider_Medusa.png/revision/latest?cb=20180103064846"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0497",
+        "name": "little_busters!",
+        "proper_name": "Little Busters!",
         "category": "copyright",
-        "encrypted_count": "dldvYg==",
-        "copyright": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+        "encrypted_count": "eFxgYw==",
+        "copyright": "Little Busters!",
+        "material": "Visual Novel",
+        "image_reference": "https://static.wikia.nocookie.net/littlebusters/images/e/e6/Site-logo.png/revision/latest?cb=20210713161239"
+      },
+      "tag2": {
+        "id": "t0557",
+        "name": "oshino_shinobu",
+        "proper_name": "Oshino Shinobu",
+        "category": "character",
+        "encrypted_count": "eF1iag==",
+        "copyright": "Monogatari Series",
         "material": "Light Novel",
-        "image_reference": "https://images.justwatch.com/poster/162530069/s718/season-2.jpg"
+        "image_reference": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb3Tn37nBnU8-trotYrRJ690Z-_yTEtTw_yNP1pGJs0p73coRZz-4LukF74hUjWw40NbbM38KO7_t25vpTE3DmRnuvrwfKfBQ_AKFc8dBytGDN7tSt7s1bfBeU30u6hE1TdETfQZk-HpkZ/s1600/zY7EiHT.jpg"
       }
     },
     {
       "tag1": {
-        "id": "t0490",
-        "name": "tartaglia_(genshin_impact)",
-        "proper_name": "Tartaglia",
-        "category": "character",
-        "encrypted_count": "eVJiag==",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/gensin-impact/images/3/3c/Tartaglia_Card.png/revision/latest?cb=20201106023840"
-      },
-      "tag2": {
-        "id": "t0374",
-        "name": "sinclair_(project_moon)",
-        "proper_name": "Sinclair",
-        "category": "character",
-        "encrypted_count": "fFJnaw==",
-        "copyright": "Project Moon",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/limbuscompany/images/a/a7/Sinclair_StandingSprite.png/revision/latest?cb=20230228041304"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0008",
-        "name": "genshin_impact",
-        "proper_name": "Genshin Impact",
+        "id": "t0114",
+        "name": "fresh_precure!",
+        "proper_name": "Fresh Precure!",
         "category": "copyright",
-        "encrypted_count": "fFNla0gA",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2602/30935168a0f21b6710dc2bd7bb37c23ed937fb9fa747d84c.png"
+        "encrypted_count": "elJgYg==",
+        "copyright": "Precure",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/logopedia/images/9/98/Fresh_Pretty_Cure_(English_2009).png/revision/latest?cb=20230828060448"
       },
       "tag2": {
-        "id": "t0272",
-        "name": "kris_(deltarune)",
-        "proper_name": "Kris",
-        "category": "character",
-        "encrypted_count": "fFxkbg==",
-        "copyright": "Deltarune",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/deltarune/images/f/fb/Kris_LINE_sticker_artwork.png/revision/latest?cb=20201120001252"
+        "id": "t0732",
+        "name": "made_in_abyss",
+        "proper_name": "Made in Abyss",
+        "category": "copyright",
+        "encrypted_count": "eFVlaQ==",
+        "copyright": "Made in Abyss",
+        "material": "Anime",
+        "image_reference": "https://vignette.wikia.nocookie.net/madeinabyss/images/c/c4/Made-In-Abyss-Logo.png/revision/latest?cb=20170708222105"
       }
     },
     {
       "tag1": {
-        "id": "t0781",
-        "name": "kiso_(kancolle)",
-        "proper_name": "Kiso",
+        "id": "t0860",
+        "name": "yu-gi-oh!_duel_monsters",
+        "proper_name": "Yu-Gi-Oh! Duel Monsters",
+        "category": "copyright",
+        "encrypted_count": "d1BmaQ==",
+        "copyright": "Yu-Gi-Oh!",
+        "material": "Anime",
+        "image_reference": "https://logos-world.net/wp-content/uploads/2024/09/Yu-Gi-Oh-Duel-Monsters-Logo-2001.png"
+      },
+      "tag2": {
+        "id": "t0594",
+        "name": "bismarck_(kancolle)",
+        "proper_name": "Bismarck",
         "category": "character",
-        "encrypted_count": "fVNjbQ==",
+        "encrypted_count": "el1vag==",
         "copyright": "Kantai Collection",
         "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Kiso.(Kantai.Collection).full.1763723.jpg"
-      },
-      "tag2": {
-        "id": "t0863",
-        "name": "kitasan_black_(umamusume)",
-        "proper_name": "Kitasan Black",
-        "category": "character",
-        "encrypted_count": "fVBjag==",
-        "copyright": "Umamusume",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/umamusume/images/7/73/Kitasan_black_anime.png/revision/latest?cb=20210109020442"
+        "image_reference": "https://s1.zerochan.net/Bismarck.(Kantai.Collection).600.2131132.jpg"
       }
     },
     {
       "tag1": {
-        "id": "t0477",
-        "name": "mushoku_tensei",
-        "proper_name": "Mushoku Tensei",
+        "id": "t0749",
+        "name": "vshojo",
+        "proper_name": "VShojo",
         "category": "copyright",
-        "encrypted_count": "d1VuYg==",
-        "copyright": "Mushoku Tensei",
-        "material": "Light Novel",
-        "image_reference": "https://skitsub.com/style/img/contant/mushoku-tensei/mushokutenseilogo.jpg"
+        "encrypted_count": "e1dubQ==",
+        "copyright": "VShojo",
+        "material": "Virtual Youtubers",
+        "image_reference": "https://static.wikia.nocookie.net/virtualyoutuber/images/7/70/VShojo_Logo.png/revision/latest?cb=20201219084925&path-prefix=id"
       },
       "tag2": {
-        "id": "t0845",
-        "name": "kama_(fate)",
-        "proper_name": "Kama",
+        "id": "t0630",
+        "name": "letty_whiterock",
+        "proper_name": "Letty Whiterock",
         "category": "character",
-        "encrypted_count": "elRmaQ==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/0/01/AssassinKamaStage3.png/revision/latest?cb=20210330120437"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0734",
-        "name": "lily_white",
-        "proper_name": "Lily White",
-        "category": "character",
-        "encrypted_count": "elZuYw==",
+        "encrypted_count": "el1gaw==",
         "copyright": "Touhou Project",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/fumo-city/images/7/7a/Lilywhitesbf.png/revision/latest?cb=20241003014301"
-      },
-      "tag2": {
-        "id": "t0946",
-        "name": "ssss.gridman",
-        "proper_name": "SSSS.Gridman",
-        "category": "copyright",
-        "encrypted_count": "dlBhaw==",
-        "copyright": "SSSS.Gridman",
-        "material": "Anime",
-        "image_reference": "https://srw-dd.suparobo.jp/images/character/character_logo_046.png"
+        "image_reference": "https://pm1.narvii.com/6315/c24bd14b452c00397597058250a72032e0353200_hq.jpg"
       }
     },
     {
       "tag1": {
-        "id": "t0642",
-        "name": "bremerton_(azur_lane)",
-        "proper_name": "Bremerton",
+        "id": "t0517",
+        "name": "taihou_(azur_lane)",
+        "proper_name": "Taihou",
         "category": "character",
-        "encrypted_count": "e1Jkbw==",
+        "encrypted_count": "eFdnbw==",
         "copyright": "Azur Lane",
         "material": "Video Game",
-        "image_reference": "https://azurlane.netojuu.com/images/thumb/d/dd/Bremerton.png/1223px-Bremerton.png"
+        "image_reference": "https://azurlane.netojuu.com/images/3/33/Taihou-chan.png"
       },
       "tag2": {
-        "id": "t0185",
-        "name": "hazbin_hotel",
-        "proper_name": "Hazbin Hotel",
-        "category": "copyright",
-        "encrypted_count": "fVZnaw==",
-        "copyright": "Hazbin Hotel",
-        "material": "Anime",
-        "image_reference": "https://logos-world.net/wp-content/uploads/2024/11/Hazbin-Hotel-Logo-2018.png"
+        "id": "t0073",
+        "name": "jonathan_joestar",
+        "proper_name": "Jonathan Joestar",
+        "category": "character",
+        "encrypted_count": "fVFiaw==",
+        "copyright": "JoJo's Bizarre Adventure",
+        "material": "Manga",
+        "image_reference": "https://static.jojowiki.com/images/thumb/b/bd/latest/20221006234855/Jonathan_Infobox_Manga.png/800px-Jonathan_Infobox_Manga.png"
       }
     },
     {
       "tag1": {
-        "id": "t0593",
-        "name": "sukuna_shinmyoumaru",
-        "proper_name": "Sukuna Shinmyoumaru",
+        "id": "t0133",
+        "name": "nitocris_(fate)",
+        "proper_name": "Nitocris",
         "category": "character",
-        "encrypted_count": "elBjaA==",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://wiki.koumakan.jp/images/shinpiroku/6/6b/ShinmyoumaruULiL.png"
-      },
-      "tag2": {
-        "id": "t0413",
-        "name": "makinami_mari_illustrious",
-        "proper_name": "Makinami Mari Illustrious",
-        "category": "character",
-        "encrypted_count": "fVFibA==",
-        "copyright": "Neon Genesis Evangelion",
-        "material": "Anime",
-        "image_reference": "https://static.zerochan.net/Makinami.Mari.Illustrious.full.2292748.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0359",
-        "name": "akai_haato",
-        "proper_name": "Akai Haato",
-        "category": "character",
-        "encrypted_count": "fFxmaA==",
-        "copyright": "Hololive",
-        "material": "Virtual Youtubers",
-        "image_reference": "https://static.wikitide.net/hololivewiki/thumb/f/f6/Akai_Haato_-_Nonstop_Story_Full_Illustration.png/640px-Akai_Haato_-_Nonstop_Story_Full_Illustration.png"
-      },
-      "tag2": {
-        "id": "t0030",
-        "name": "mahou_shoujo_madoka_magica_(anime)",
-        "proper_name": "Mahou Shoujo Madoka Magica",
-        "category": "copyright",
-        "encrypted_count": "el1vYkQ=",
-        "copyright": "Mahou Shoujo Madoka Magica",
-        "material": "Anime",
-        "image_reference": "https://upload.wikimedia.org/wikipedia/en/f/fc/MadokaBD.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0811",
-        "name": "reisalin_stout",
-        "proper_name": "Reisalin Stout",
-        "category": "character",
-        "encrypted_count": "e1RvaA==",
-        "copyright": "Atelier Series",
-        "material": "Video Game",
-        "image_reference": "https://atelier.wiki.gg/images/thumb/5/5d/A25_Ryza_Master's_Right-Hand.png/600px-A25_Ryza_Master's_Right-Hand.png"
-      },
-      "tag2": {
-        "id": "t0409",
-        "name": "jeanne_d'arc_alter_(swimsuit_berserker)_(fate)",
-        "proper_name": "Jeanne d'Arc Alter (Swimsuit Berserker)",
-        "category": "character",
-        "encrypted_count": "eldhbQ==",
+        "encrypted_count": "fVdmaw==",
         "copyright": "Fate Series",
         "material": "Video Game",
-        "image_reference": "https://pbs.twimg.com/media/F5bt4ELbIAAhnjv.jpg"
+        "image_reference": "https://static.wikia.nocookie.net/fatedomination/images/4/44/Catalyst_Nitocris.png/revision/latest?cb=20230702184029"
+      },
+      "tag2": {
+        "id": "t0570",
+        "name": "fullmetal_alchemist",
+        "proper_name": "Fullmetal Alchemist",
+        "category": "copyright",
+        "encrypted_count": "eVVubg==",
+        "copyright": "Fullmetal Alchemist",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/logopedia/images/a/a6/FMA_logo.jpg/revision/latest?cb=20130923075031"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0709",
+        "name": "machikado_mazoku",
+        "proper_name": "Machikado Mazoku",
+        "category": "copyright",
+        "encrypted_count": "elNubg==",
+        "copyright": "Machikado Mazoku",
+        "material": "Anime",
+        "image_reference": "https://images.seeklogo.com/logo-png/46/1/machikado-mazoku-logo-png_seeklogo-463180.png"
+      },
+      "tag2": {
+        "id": "t0626",
+        "name": "shiranui_(kancolle)",
+        "proper_name": "Shiranui",
+        "category": "character",
+        "encrypted_count": "elJkaQ==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://i.pinimg.com/736x/a4/09/63/a4096367108d3f3fd39fbe4c3ca1bb30.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0830",
+        "name": "naganami_(kancolle)",
+        "proper_name": "Naganami",
+        "category": "character",
+        "encrypted_count": "fVZgYg==",
+        "copyright": "Kantai Collection",
+        "material": "Video Game",
+        "image_reference": "https://static.zerochan.net/Naganami.(Kantai.Collection).full.2266442.jpg"
+      },
+      "tag2": {
+        "id": "t0795",
+        "name": "sanji_(one_piece)",
+        "proper_name": "Sanji",
+        "category": "character",
+        "encrypted_count": "eFJibw==",
+        "copyright": "One Piece",
+        "material": "Anime",
+        "image_reference": "https://vignette.wikia.nocookie.net/onepiece/images/4/47/Sanji14.jpg/revision/latest?cb=20140813105919&path-prefix=cs"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0640",
+        "name": "akiyama_yukari",
+        "proper_name": "Akiyama Yukari",
+        "category": "character",
+        "encrypted_count": "e1RkYw==",
+        "image_reference": "https://vignette.wikia.nocookie.net/gup/images/9/94/Yukariofficial.png/revision/latest?cb=20170124073104"
+      },
+      "tag2": {
+        "id": "t0349",
+        "name": "laffey_(azur_lane)",
+        "proper_name": "Laffey",
+        "category": "character",
+        "encrypted_count": "fFxnbg==",
+        "copyright": "Azur Lane",
+        "material": "Video Game",
+        "image_reference": "https://azurlane.netojuu.com/images/2/2a/Laffey.png"
       }
     }
   ]
