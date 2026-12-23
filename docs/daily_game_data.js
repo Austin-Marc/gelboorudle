@@ -1,230 +1,230 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-22T10:55:17.709461+00:00
-// Date: 2026-12-22
+// Generated on: 2026-12-23T11:03:38.768729+00:00
+// Date: 2026-12-23
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0466",
-        "name": "clorinde_(genshin_impact)",
-        "proper_name": "Clorinde",
-        "category": "character",
-        "encrypted_count": "fFBiaQ==",
-        "copyright": "Genshin Impact",
+        "id": "t0487",
+        "name": "kemono_friends_3",
+        "proper_name": "Kemono Friends 3",
+        "category": "copyright",
+        "encrypted_count": "eFFvaw==",
+        "copyright": "Kemono Friends",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/gensin-impact/images/b/b8/Clorinde_Introduction_Card.png/revision/latest?cb=20240422100307"
+        "image_reference": "https://www.japari-library.com/images/b/bb/Kemono_Friends_3_Logo.png"
       },
       "tag2": {
-        "id": "t0832",
-        "name": "giorno_giovanna",
-        "proper_name": "Giorno Giovanna",
+        "id": "t0563",
+        "name": "power_(chainsaw_man)",
+        "proper_name": "Power",
         "category": "character",
-        "encrypted_count": "fV1hag==",
-        "copyright": "JoJo's Bizarre Adventure",
+        "encrypted_count": "eFNjYw==",
+        "copyright": "Chainsaw Man",
         "material": "Manga",
-        "image_reference": "https://static.jojowiki.com/images/thumb/4/4a/latest/20210422070411/Giorno_Giovanna_Infobox_Anime.png/400px-Giorno_Giovanna_Infobox_Anime.png"
+        "image_reference": "https://static.wikia.nocookie.net/p__/images/6/60/Power_Infobox.png/revision/latest?cb=20221018191230&path-prefix=protagonist"
       }
     },
     {
       "tag1": {
-        "id": "t0463",
-        "name": "aubrey_(faraway)_(omori)",
-        "proper_name": "Aubrey",
-        "category": "character",
-        "encrypted_count": "fFZubA==",
-        "copyright": "Omori",
+        "id": "t0633",
+        "name": "love_live!_school_idol_festival",
+        "proper_name": "Love Live! School Idol Festival",
+        "category": "copyright",
+        "encrypted_count": "fVZuakg=",
+        "copyright": "Love Live!",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/omori/images/8/88/DW_Aubrey_Fullbody_Profile.png/revision/latest?cb=20221031041200"
+        "image_reference": "https://www.kindpng.com/picc/m/102-1023896_love-live-school-idol-festival-logo-hd-png.png"
       },
       "tag2": {
-        "id": "t0199",
-        "name": "yuki_setsuna",
-        "proper_name": "Yuki Setsuna",
+        "id": "t0906",
+        "name": "aru_(blue_archive)",
+        "proper_name": "Aru",
         "category": "character",
-        "encrypted_count": "e1dmaQ==",
-        "copyright": "Love Live! Series",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/love-live/images/a/ab/PDP_Profile_Image_-_Setsuna_Yuki.png/revision/latest?cb=20181005192611"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0464",
-        "name": "seiun_sky_(umamusume)",
-        "proper_name": "Seiun Sky",
-        "category": "character",
-        "encrypted_count": "fFVgbA==",
-        "copyright": "Umamusume",
-        "material": "Video Game",
-        "image_reference": "https://cdn.umamusu.wiki/thumb/Seiun_Sky_(Main).png/640px-Seiun_Sky_(Main).png"
-      },
-      "tag2": {
-        "id": "t0337",
-        "name": "kaenbyou_rin_(cat)",
-        "proper_name": "Kaenbyou Rin",
-        "category": "character",
-        "encrypted_count": "fFBlYg==",
-        "copyright": "Touhou Project",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/touhou/images/b/b2/RinSubAni.png/revision/latest/thumbnail/width/360/height/450?cb=20091025143107"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0925",
-        "name": "hiiragi_kagami",
-        "proper_name": "Hiiragi Kagami",
-        "category": "character",
-        "encrypted_count": "eVBnYg==",
-        "copyright": "Lucky Star",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/luckystar/images/c/c9/Kagami-san.gif/revision/latest?cb=20120723133124"
-      },
-      "tag2": {
-        "id": "t0071",
-        "name": "nicole_demara",
-        "proper_name": "Nicole Demara",
-        "category": "character",
-        "encrypted_count": "fVJibQ==",
+        "encrypted_count": "eFZvYg==",
         "copyright": "Blue Archive",
         "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest?cb=20240707011646"
+        "image_reference": "https://static.wikia.nocookie.net/blue-archive/images/0/0d/Aru_Portrait.png/revision/latest?cb=20220420065116"
       }
     },
     {
       "tag1": {
-        "id": "t0856",
-        "name": "metal_gear_(series)",
-        "proper_name": "Metal Gear Series",
-        "category": "copyright",
-        "encrypted_count": "el1uag==",
-        "copyright": "Metal Gear Series",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/konamiverse/images/6/60/Metal_Gear_Series_Logo_a.png/revision/latest/scale-to-width-down/350?cb=20190803173003"
-      },
-      "tag2": {
-        "id": "t0064",
-        "name": "nessa_(pokemon)",
-        "proper_name": "Nessa",
+        "id": "t0453",
+        "name": "carmine_(pokemon)",
+        "proper_name": "Carmine",
         "category": "character",
-        "encrypted_count": "e1VmaQ==",
+        "encrypted_count": "fFJuag==",
         "copyright": "Pokemon",
         "material": "Video Game",
-        "image_reference": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/Pokemon-Nessa.png/220px-Pokemon-Nessa.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0360",
-        "name": "male_byleth_(fire_emblem)",
-        "proper_name": "Byleth (Male)",
-        "category": "character",
-        "encrypted_count": "el1uYg==",
-        "copyright": "Fire Emblem",
-        "material": "Video Game",
-        "image_reference": "https://fireemblemwiki.org/w/images/thumb/7/7a/FETH_Byleth_m.png/1200px-FETH_Byleth_m.png"
+        "image_reference": "https://archives.bulbagarden.net/media/upload/e/e6/Scarlet_Violet_Carmine.png"
       },
       "tag2": {
-        "id": "t0301",
-        "name": "tomoe_gozen_(fate)",
-        "proper_name": "Tomoe Gozen",
+        "id": "t0724",
+        "name": "kishin_sagume",
+        "proper_name": "Kishin Sagume",
         "category": "character",
-        "encrypted_count": "fVRmaw==",
-        "copyright": "Fate Series",
-        "material": "Video Game",
-        "image_reference": "https://pm1.narvii.com/6999/99662f2ac78d6680faaed4cc6b30d0b4757f43dcr1-850-1073v2_hq.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0446",
-        "name": "saten_ruiko",
-        "proper_name": "Saten Ruiko",
-        "category": "character",
-        "encrypted_count": "fVRubg==",
-        "copyright": "Toaru Series",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/to-aru-majutsu-no-index/images/7/7f/Saten_Ruiko_Winter_Clothing_(Anime).png/revision/latest?cb=20200814135039"
-      },
-      "tag2": {
-        "id": "t0152",
-        "name": "final_fantasy_ix",
-        "proper_name": "Final Fantasy IX",
-        "category": "copyright",
-        "encrypted_count": "eldkbg==",
-        "copyright": "Final Fantasy",
-        "material": "Video Game",
-        "image_reference": "https://www.pngmart.com/files/22/Final-Fantasy-IX-Logo-PNG-File.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0927",
-        "name": "kijin_seija",
-        "proper_name": "Kijin Seija",
-        "category": "character",
-        "encrypted_count": "e1ZlaA==",
+        "encrypted_count": "elZkbg==",
         "copyright": "Touhou Project",
         "material": "Video Game",
-        "image_reference": "https://en.touhouwiki.net/images/thumb/6/67/Th14Seija.png/200px-Th14Seija.png"
-      },
-      "tag2": {
-        "id": "t0731",
-        "name": "phantom_blood",
-        "proper_name": "Phantom Blood",
-        "category": "copyright",
-        "encrypted_count": "f1NjbQ==",
-        "copyright": "JoJo's Bizarre Adventure",
-        "material": "Manga",
-        "image_reference": "https://static.jojowiki.com/images/b/b4/latest/20200325022741/Phantom_Blood_Logo.png"
+        "image_reference": "https://static.wikia.nocookie.net/touhou/images/5/5a/TH15Sagume.png/revision/latest?cb=20150908222725"
       }
     },
     {
       "tag1": {
-        "id": "t0666",
-        "name": "mutsuki_(blue_archive)",
-        "proper_name": "Mutsuki",
-        "category": "character",
-        "encrypted_count": "e1Rkbg==",
-        "copyright": "Blue Archive",
-        "material": "Video Game",
-        "image_reference": "https://static.wikitide.net/bluearchivewiki/0/0b/Mutsuki.png?version=2e993a16b7a3dc23ac5e15685f9e4c9f"
-      },
-      "tag2": {
-        "id": "t0626",
-        "name": "shiranui_(kancolle)",
-        "proper_name": "Shiranui",
-        "category": "character",
-        "encrypted_count": "elJkaQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://i.pinimg.com/736x/a4/09/63/a4096367108d3f3fd39fbe4c3ca1bb30.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0754",
-        "name": "gegege_no_kitarou",
-        "proper_name": "GeGeGe no Kitarou",
+        "id": "t0016",
+        "name": "love_live!",
+        "proper_name": "Love Live!",
         "category": "copyright",
-        "encrypted_count": "e1RlYg==",
-        "copyright": "GeGeGe no Kitarou",
+        "encrypted_count": "f1NjbEAH",
+        "copyright": "Love Live!",
         "material": "Anime",
-        "image_reference": "https://images.launchbox-app.com/82f56e88-1d89-4c7f-95d4-b5ffdf87c0be.png"
+        "image_reference": "https://upload.wikimedia.org/wikipedia/en/b/b9/Love_Live%21_promotional_image.jpg"
       },
       "tag2": {
-        "id": "t0329",
-        "name": "asahina_mafuyu",
-        "proper_name": "Asahina Mafuyu",
+        "id": "t0196",
+        "name": "charizard",
+        "proper_name": "Charizard",
         "category": "character",
-        "encrypted_count": "fFdhag==",
-        "copyright": "Project Sekai: Colorful Stage! feat. Hatsune Miku",
+        "encrypted_count": "fVxmaw==",
+        "copyright": "Pok\u00e9mon",
         "material": "Video Game",
-        "image_reference": "https://colorfulstage.com/img/ogtag_twitter.png"
+        "image_reference": "https://i.pinimg.com/originals/d2/d8/40/d2d8405e5600dafbd7e042fe30f39ae6.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0959",
+        "name": "synthesizer_v",
+        "proper_name": "Synthesizer V",
+        "category": "copyright",
+        "encrypted_count": "e1Vhbg==",
+        "copyright": "Synthesizer V",
+        "material": "Music Software",
+        "image_reference": "https://moegirl.uk/images/1/1a/Synthesizer_V_R2_logo.png"
+      },
+      "tag2": {
+        "id": "t0236",
+        "name": "azumanga_daioh",
+        "proper_name": "Azumanga Daioh",
+        "category": "copyright",
+        "encrypted_count": "f1RgaA==",
+        "copyright": "Azumanga Daioh",
+        "material": "Manga",
+        "image_reference": "https://static.wikitide.net/bearboneswiki/f/f3/Azumanga_Daioh_logo.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0067",
+        "name": "jack_the_ripper_(fate/apocrypha)",
+        "proper_name": "Jack the Ripper",
+        "category": "character",
+        "encrypted_count": "fV1iYw==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/c/c8/Assassin_of_black.png/revision/latest?cb=20130824114138"
+      },
+      "tag2": {
+        "id": "t0178",
+        "name": "tsukishiro_yanagi",
+        "proper_name": "Tsukishiro Yanagi",
+        "category": "character",
+        "encrypted_count": "fFxubg==",
+        "copyright": "Zenless Zone Zero",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/cb/Agent_Tsukishiro_Yanagi_Portrait.png/revision/latest/scale-to-width-down/1200?cb=20241106030347"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0298",
+        "name": "hayami_kanade",
+        "proper_name": "Hayami Kanade",
+        "category": "character",
+        "encrypted_count": "fF1kaw==",
+        "copyright": "IdolMaster Cinderella Girls",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/cinderella-girls/images/d/d1/200037R-Hayami-Kanade-Cool.png/revision/latest?cb=20180905181124"
+      },
+      "tag2": {
+        "id": "t0791",
+        "name": "sangonomiya_kokomi",
+        "proper_name": "Sangonomiya Kokomi",
+        "category": "character",
+        "encrypted_count": "elZmaQ==",
+        "copyright": "Genshin Impact",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/genshin-impact/images/8/8c/Character_Sangonomiya_Kokomi_Card.png/revision/latest?cb=20230429082521&path-prefix=de"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0638",
+        "name": "d.va_(overwatch)",
+        "proper_name": "D.Va",
+        "category": "character",
+        "encrypted_count": "e1FjbA==",
+        "copyright": "Overwatch",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/1/1a/OW2_Dva.png/revision/latest?cb=20220930190845"
+      },
+      "tag2": {
+        "id": "t0269",
+        "name": "fushiguro_megumi",
+        "proper_name": "Fushiguro Megumi",
+        "category": "character",
+        "encrypted_count": "elRkaw==",
+        "copyright": "Jujutsu Kaisen",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/8/8d/Megumi_Fushiguro_(Anime).png/revision/latest?cb=20201213115916&path-prefix=pl"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0317",
+        "name": "shining_nikki",
+        "proper_name": "Shining Nikki",
+        "category": "copyright",
+        "encrypted_count": "fFNgbw==",
+        "copyright": "Shining Nikki",
+        "material": "Mobile Game",
+        "image_reference": "https://static.wikia.nocookie.net/shining-nikki/images/e/ee/Shining_Nikki_logo_(TW-CN).png/revision/latest/scale-to-width-down/268?cb=20210506215012"
+      },
+      "tag2": {
+        "id": "t0817",
+        "name": "female_corrin_(fire_emblem)",
+        "proper_name": "Female Corrin",
+        "category": "character",
+        "encrypted_count": "el1jYg==",
+        "copyright": "Fire Emblem",
+        "material": "Video Game",
+        "image_reference": "https://vignette.wikia.nocookie.net/fireemblem/images/a/aa/Female_Corrin_Heroes.png/revision/latest?cb=20170210061649"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0583",
+        "name": "amami_haruka",
+        "proper_name": "Amami Haruka",
+        "category": "character",
+        "encrypted_count": "e1xjbg==",
+        "copyright": "The Idolmaster",
+        "material": "Video Game",
+        "image_reference": "https://vignette.wikia.nocookie.net/idolmaster/images/1/1a/Normal_Haruka_Amami_Mobage_Transparent.png/revision/latest?cb=20180709223230"
+      },
+      "tag2": {
+        "id": "t0535",
+        "name": "mahou_shoujo_madoka_magica:_hangyaku_no_monogatari",
+        "proper_name": "Mahou Shoujo Madoka Magica: Hangyaku no Monogatari",
+        "category": "copyright",
+        "encrypted_count": "e1Bhaw==",
+        "copyright": "Mahou Shoujo Madoka Magica",
+        "material": "Anime",
+        "image_reference": "https://www.animeclick.it/immagini/manga/Gekijouban_Madoka_Magica_Magica_Shinpen_Hangyaku_no_Monogatari/cover/Gekijouban_Madoka_Magica_Magica_Shinpen_Hangyaku_no_Monogatari-cover.jpg"
       }
     }
   ]
