@@ -1,228 +1,230 @@
 // Generated daily challenge - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-24T11:04:08.639039+00:00
-// Date: 2026-12-24
+// Generated on: 2026-12-25T11:15:05.501271+00:00
+// Date: 2026-12-25
 
 const DAILY_GAME_DATA = {
   "version": "1.0",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "key": "NdVZq1TZsWX7ELQX",
   "pairs": [
     {
       "tag1": {
-        "id": "t0436",
-        "name": "yi_sang_(project_moon)",
-        "proper_name": "Yi Sang",
+        "id": "t0938",
+        "name": "phainon_(honkai:_star_rail)",
+        "proper_name": "Phainon",
         "category": "character",
-        "encrypted_count": "fFBjYw==",
-        "copyright": "Project Moon",
+        "encrypted_count": "e1Jhbg==",
+        "copyright": "Honkai: Star Rail",
         "material": "Video Game",
-        "image_reference": "https://static.zerochan.net/Yi.Sang.full.4190667.png"
+        "image_reference": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Ordain_of_the_Chrysos_Heir_Phainon.png/revision/latest?cb=20241122123229"
       },
       "tag2": {
-        "id": "t0408",
-        "name": "skyla_(pokemon)",
-        "proper_name": "Skyla",
-        "category": "character",
-        "encrypted_count": "e1Fgbg==",
-        "copyright": "Pok\u00e9mon",
-        "material": "Video Game",
-        "image_reference": "https://archives.bulbagarden.net/media/upload/d/d2/Spr_Masters_Skyla.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0631",
-        "name": "dark_souls_(series)",
-        "proper_name": "Dark Souls Series",
+        "id": "t0881",
+        "name": "final_fantasy_iv",
+        "proper_name": "Final Fantasy IV",
         "category": "copyright",
-        "encrypted_count": "eFVlYg==",
-        "copyright": "Dark Souls Series",
+        "encrypted_count": "fVxmbA==",
+        "copyright": "Final Fantasy",
         "material": "Video Game",
-        "image_reference": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg"
-      },
-      "tag2": {
-        "id": "t0852",
-        "name": "arch_bishop_(ragnarok_online)",
-        "proper_name": "Arch Bishop",
-        "category": "character",
-        "encrypted_count": "fVJibQ==",
-        "copyright": "Ragnarok Online",
-        "material": "Video Game",
-        "image_reference": "https://gamepedia.cursecdn.com/ragnarok_gamepedia_en/2/20/Character_Archbishop.jpg"
+        "image_reference": "https://cdn.finalfantasywiki.com/f/fe/FFIV_logo.png"
       }
     },
     {
       "tag1": {
-        "id": "t0659",
-        "name": "kasumi_(kancolle)",
-        "proper_name": "Kasumi",
+        "id": "t0090",
+        "name": "artoria_pendragon_(lancer)_(fate)",
+        "proper_name": "Artoria Pendragon (Lancer)",
         "category": "character",
-        "encrypted_count": "elFibQ==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/p__/images/6/6b/Kasumi.png/revision/latest?cb=20150606171159&path-prefix=protagonist"
-      },
-      "tag2": {
-        "id": "t0033",
-        "name": "kemono_friends",
-        "proper_name": "Kemono Friends",
-        "category": "copyright",
-        "encrypted_count": "e1xibEg=",
-        "copyright": "Kemono Friends",
-        "material": "Anime",
-        "image_reference": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e1/Kemono_Friends_Anime_Key_Visual_Art.jpg/250px-Kemono_Friends_Anime_Key_Visual_Art.jpg"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0483",
-        "name": "hinoshita_kaho",
-        "proper_name": "Hinoshita Kaho",
-        "category": "character",
-        "encrypted_count": "e1ZmYw==",
-        "image_reference": "https://static.wikia.nocookie.net/love-live/images/1/17/Kaho_Hinoshita_2024.png/revision/latest/scale-to-width-down/1200?cb=20240413123839"
-      },
-      "tag2": {
-        "id": "t0597",
-        "name": "flower_knight_girl",
-        "proper_name": "Flower Knight Girl",
-        "category": "copyright",
-        "encrypted_count": "e1FmYg==",
-        "copyright": "Flower Knight Girl",
-        "material": "Video Game",
-        "image_reference": "https://flower-knight-girl.com/shared/img/top/main_logo.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0647",
-        "name": "marcille_donato",
-        "proper_name": "Marcille Donato",
-        "category": "character",
-        "encrypted_count": "e1Rmag==",
-        "copyright": "Dorohedoro",
-        "material": "Manga",
-        "image_reference": "https://static.wikia.nocookie.net/p__/images/9/99/Marcille_Donato_Delicious_Dungeon_anime_character_render.png/revision/latest?cb=20240218173012&path-prefix=protagonist"
-      },
-      "tag2": {
-        "id": "t0437",
-        "name": "tighnari_(genshin_impact)",
-        "proper_name": "Tighnari",
-        "category": "character",
-        "encrypted_count": "fFFkaQ==",
-        "copyright": "Genshin Impact",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/gensin-impact/images/c/ce/Character_Tighnari_Full_Wish.png/revision/latest?cb=20220824042927"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0529",
-        "name": "shiina_taki",
-        "proper_name": "Shiina Taki",
-        "category": "character",
-        "encrypted_count": "e1Rvaw==",
-        "copyright": "Unknown",
-        "material": "Unknown",
-        "image_reference": "https://static.wikitide.net/houkai2ndwiki/thumb/1/12/Shiina_Taki_Awaken.webp/310px-Shiina_Taki_Awaken.webp.png"
-      },
-      "tag2": {
-        "id": "t0854",
-        "name": "path_to_nowhere",
-        "proper_name": "Path to Nowhere",
-        "category": "copyright",
-        "encrypted_count": "fVxmaw==",
-        "copyright": "Path to Nowhere",
-        "material": "Video Game",
-        "image_reference": "https://static.jojowiki.com/images/archive/f/f2/20240126233527!Path_to_Nowhere_Logo.png"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0039",
-        "name": "mordred_(fate/apocrypha)",
-        "proper_name": "Mordred",
-        "category": "character",
-        "encrypted_count": "e1ZlbA==",
-        "copyright": "Fate/Apocrypha",
-        "material": "anime",
-        "image_reference": "https://static.wikia.nocookie.net/fategrandorder/images/d/da/S076_Stage3.webp/revision/latest/scale-to-width/360?cb=20220910153017"
-      },
-      "tag2": {
-        "id": "t0215",
-        "name": "kuma_(kancolle)",
-        "proper_name": "Kuma",
-        "category": "character",
-        "encrypted_count": "fFJuYg==",
-        "copyright": "Kantai Collection",
-        "material": "Video Game",
-        "image_reference": "https://static.wikia.nocookie.net/p__/images/7/74/Kuma.png/revision/latest/scale-to-width-down/300?cb=20151127111153&path-prefix=protagonist"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0252",
-        "name": "kochou_shinobu",
-        "proper_name": "Kochou Shinobu",
-        "category": "character",
-        "encrypted_count": "fVNjaA==",
-        "copyright": "Demon Slayer: Kimetsu no Yaiba",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/e/e5/Shinobu_anime.png/revision/latest/scale-to-width-down/1200?cb=20211119011810"
-      },
-      "tag2": {
-        "id": "t0385",
-        "name": "yang_xiao_long",
-        "proper_name": "Yang Xiao Long",
-        "category": "character",
-        "encrypted_count": "elVlaA==",
-        "copyright": "RWBY",
-        "material": "Anime",
-        "image_reference": "https://static.wikia.nocookie.net/rwby/images/8/89/Yang-v8-infobox.png/revision/latest/scale-to-width-down/1200?cb=20200726010350"
-      }
-    },
-    {
-      "tag1": {
-        "id": "t0587",
-        "name": "reze_(chainsaw_man)",
-        "proper_name": "Reze",
-        "category": "character",
-        "encrypted_count": "e1xnaA==",
-        "copyright": "Chainsaw Man",
-        "material": "Manga",
-        "image_reference": "https://static.wikia.nocookie.net/chainsaw-man/images/1/19/Reze_Infobox.png/revision/latest?cb=20230420070115"
-      },
-      "tag2": {
-        "id": "t0344",
-        "name": "emiya_kiritsugu",
-        "proper_name": "Emiya Kiritsugu",
-        "category": "character",
-        "encrypted_count": "fFJibw==",
+        "encrypted_count": "elFhaw==",
         "copyright": "Fate Series",
         "material": "Video Game",
-        "image_reference": "https://pm1.narvii.com/7326/284a5545869ad21ac461b4091907ce74a4665745r1-584-800v2_hq.jpg"
+        "image_reference": "https://static.wikia.nocookie.net/character-stats-and-profiles/images/9/93/LancerArturiaStage3.jpg/revision/latest?cb=20191026015024"
+      },
+      "tag2": {
+        "id": "t0911",
+        "name": "morrigan_aensland",
+        "proper_name": "Morrigan Aensland",
+        "category": "character",
+        "encrypted_count": "f1RnbEU=",
+        "copyright": "Darkstalkers",
+        "material": "Video Game",
+        "image_reference": "https://static.tvtropes.org/pmwiki/pub/images/morrigan_90.png"
       }
     },
     {
       "tag1": {
-        "id": "t0155",
-        "name": "summer_pockets",
-        "proper_name": "Summer Pockets",
-        "category": "copyright",
-        "encrypted_count": "fVVlYw==",
-        "copyright": "Summer Pockets",
-        "material": "Visual Novel",
-        "image_reference": "https://wiki.ruliweb.com/images/thumb/6/66/\uc11c\uba38\ud3ec\ucf13_logo.png/640px-\uc11c\uba38\ud3ec\ucf13_logo.png"
+        "id": "t0704",
+        "name": "raiden_mei",
+        "proper_name": "Raiden Mei",
+        "category": "character",
+        "encrypted_count": "elFmbg==",
+        "copyright": "Honkai Impact 3rd",
+        "material": "Video Game",
+        "image_reference": "https://gamepedia.cursecdn.com/honkaiimpact3_gamepedia_en/c/c6/Crimson_Impulse.png"
       },
       "tag2": {
-        "id": "t0835",
-        "name": "don_quixote_(project_moon)",
-        "proper_name": "Don Quixote",
+        "id": "t0791",
+        "name": "sangonomiya_kokomi",
+        "proper_name": "Sangonomiya Kokomi",
         "category": "character",
-        "encrypted_count": "fVNhYw==",
-        "copyright": "Project Moon",
+        "encrypted_count": "elZmaQ==",
+        "copyright": "Genshin Impact",
         "material": "Video Game",
-        "image_reference": "https://cdn.donmai.us/original/3c/f6/3cf6f87b76563d2c5a3724ec391f9976.jpg"
+        "image_reference": "https://static.wikia.nocookie.net/genshin-impact/images/8/8c/Character_Sangonomiya_Kokomi_Card.png/revision/latest?cb=20230429082521&path-prefix=de"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0677",
+        "name": "meltryllis_(fate)",
+        "proper_name": "Meltryllis",
+        "category": "character",
+        "encrypted_count": "elxiaA==",
+        "copyright": "Fate Series",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/typemoon/images/e/e9/Meltryllis.png/revision/latest?cb=20121214101028"
+      },
+      "tag2": {
+        "id": "t0507",
+        "name": "watanabe_you",
+        "proper_name": "Watanabe You",
+        "category": "character",
+        "encrypted_count": "d1FnaQ==",
+        "copyright": "Love Live! Sunshine!!",
+        "material": "Anime",
+        "image_reference": "https://static.zerochan.net/Watanabe.You.full.2918010.png"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0516",
+        "name": "inoue_takina",
+        "proper_name": "Inoue Takina",
+        "category": "character",
+        "encrypted_count": "e1NiaQ==",
+        "copyright": "Lycoris Recoil",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/lycoris-recoil/images/e/e1/Takina_Inoue.png/revision/latest?cb=20220621164845"
+      },
+      "tag2": {
+        "id": "t0278",
+        "name": "arcane:_league_of_legends",
+        "proper_name": "Arcane: League of Legends",
+        "category": "copyright",
+        "encrypted_count": "fF1maA==",
+        "copyright": "League of Legends",
+        "material": "TV Show",
+        "image_reference": "https://wiki.leagueoflegends.com/en-us/images/thumb/Arcane_logo.png/800px-Arcane_logo.png?9d3f3&20240907135348"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0917",
+        "name": "asuna_(bunny)_(blue_archive)",
+        "proper_name": "Asuna (Bunny)",
+        "category": "character",
+        "encrypted_count": "eFZgaw==",
+        "copyright": "Blue Archive",
+        "material": "Video Game",
+        "image_reference": "https://static.wikitide.net/bluearchivewiki/thumb/6/66/Asuna_(Bunny_Girl)_00.png/326px-Asuna_(Bunny_Girl)_00.png"
+      },
+      "tag2": {
+        "id": "t0151",
+        "name": "miyu_edelfelt",
+        "proper_name": "Miyu Edelfelt",
+        "category": "character",
+        "encrypted_count": "elRjaA==",
+        "copyright": "Fate Series",
+        "material": "Anime",
+        "image_reference": "https://vignette.wikia.nocookie.net/typemoon/images/3/37/Miyu_Edelfelt_(Fate_Kaleid_-_Uniforme).png/revision/latest?cb=20200808040558&path-prefix=es"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0959",
+        "name": "synthesizer_v",
+        "proper_name": "Synthesizer V",
+        "category": "copyright",
+        "encrypted_count": "e1Vhbg==",
+        "copyright": "Synthesizer V",
+        "material": "Music Software",
+        "image_reference": "https://moegirl.uk/images/1/1a/Synthesizer_V_R2_logo.png"
+      },
+      "tag2": {
+        "id": "t0827",
+        "name": "hifumi_(blue_archive)",
+        "proper_name": "Hifumi",
+        "category": "character",
+        "encrypted_count": "fV1kbA==",
+        "copyright": "Blue Archive",
+        "material": "Video Game",
+        "image_reference": "https://s1.zerochan.net/Ajitani.Hifumi.600.3693607.jpg"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0723",
+        "name": "narukami_yu",
+        "proper_name": "Narukami Yu",
+        "category": "character",
+        "encrypted_count": "elxiaw==",
+        "copyright": "Persona",
+        "material": "Video Game",
+        "image_reference": "https://blazblue.wiki/images/2/2e/BlazBlue_Cross_Tag_Battle_Yu_Narukami_Main.png"
+      },
+      "tag2": {
+        "id": "t0023",
+        "name": "nijisanji",
+        "proper_name": "Nijisanji",
+        "category": "copyright",
+        "encrypted_count": "eVNhbEg=",
+        "copyright": "Nijisanji",
+        "material": "Virtual Youtubers",
+        "image_reference": "https://static.wikia.nocookie.net/fictionalcrossover/images/7/73/Nijisanji_Logo.png/revision/latest/scale-to-width-down/1200?cb=20221027135628"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0919",
+        "name": "disgaea",
+        "proper_name": "Disgaea",
+        "category": "copyright",
+        "encrypted_count": "d1Fgbg==",
+        "copyright": "Disgaea",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/disgaea/images/3/38/Disgaea-logo.jpg/revision/latest?cb=20080820161217&path-prefix=en"
+      },
+      "tag2": {
+        "id": "t0109",
+        "name": "weiss_schnee",
+        "proper_name": "Weiss Schnee",
+        "category": "character",
+        "encrypted_count": "elNkbQ==",
+        "copyright": "RWBY",
+        "material": "Anime",
+        "image_reference": "https://static.wikia.nocookie.net/rwby/images/5/5c/WeissSchnee-V5C2.png/revision/latest?cb=20241205032544"
+      }
+    },
+    {
+      "tag1": {
+        "id": "t0036",
+        "name": "usami_sumireko",
+        "proper_name": "Usami Sumireko",
+        "category": "character",
+        "encrypted_count": "fFJnaA==",
+        "copyright": "Touhou Project",
+        "material": "Video Game",
+        "image_reference": "https://static.wikia.nocookie.net/vsbattles/images/d/d8/Th145Sumireko.png/revision/latest?cb=20151127030013"
+      },
+      "tag2": {
+        "id": "t0636",
+        "name": "puyopuyo",
+        "proper_name": "Puyo Puyo",
+        "category": "copyright",
+        "encrypted_count": "eFJgbA==",
+        "copyright": "Puyo Puyo",
+        "material": "Video Game",
+        "image_reference": "https://vignette.wikia.nocookie.net/fantendo/images/0/08/Puyo_Puyo_logo.png/revision/latest?cb=20171226110616"
       }
     }
   ]
